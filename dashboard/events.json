@@ -1,9 +1,26 @@
 {
   "events": [
     {
-      "id": "427d508d-cacd-8105-8356-d7e4c5ff64b4",
+      "id": "428d508d-cacd-8186-87f1-f7aea948268e",
+      "name": "Oud: Between Two Worlds",
+      "date": "2026-11-30",
+      "time": "",
+      "location": "MIT Campus, Cambridge, MA",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://calendar.mit.edu/event/oud-between-two-worlds",
+      "source": "MIT Events",
+      "categories": [
+        "Middle Eastern"
+      ],
+      "latitude": 42.3601,
+      "longitude": -71.0942
+    },
+    {
+      "id": "428d508d-cacd-8197-9e80-d176c66650d7",
       "name": "Understanding Islam and Muslims",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "MIT Campus, Cambridge, MA",
       "address": "",
@@ -18,9 +35,9 @@
       "longitude": -71.0942
     },
     {
-      "id": "427d508d-cacd-81fd-b49d-d818a0e3e42b",
+      "id": "428d508d-cacd-815e-9b78-cb62d070820e",
       "name": "Your privacy choices",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Boston, MA",
       "address": "",
@@ -35,9 +52,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-81c1-893a-e7198cf7020e",
+      "id": "428d508d-cacd-8138-bf84-e9bda542a201",
       "name": "Your privacy choices",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Boston, MA",
       "address": "",
@@ -52,9 +69,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8110-a0c4-ee8e438fcc99",
+      "id": "428d508d-cacd-81a7-940a-e2bdd495021f",
       "name": "Your privacy choices",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Boston, MA",
       "address": "",
@@ -70,9 +87,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8185-bf5a-fb4a59a61678",
+      "id": "428d508d-cacd-81ba-87ef-db6cff34ead9",
       "name": "Your privacy choices",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Boston, MA",
       "address": "",
@@ -87,9 +104,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8136-a1ca-c40fb31a96bb",
+      "id": "428d508d-cacd-81aa-a42a-e71d6ae8b9fd",
       "name": "Your privacy choices",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Boston, MA",
       "address": "",
@@ -105,9 +122,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-811d-b8ac-c7911c5a197a",
+      "id": "428d508d-cacd-8190-bd0b-f65a9a70355e",
       "name": "Your privacy choices",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Boston, MA",
       "address": "",
@@ -122,9 +139,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-814f-8a26-c9611af913bc",
+      "id": "428d508d-cacd-8199-85a0-f902753a7e1d",
       "name": "Your privacy choices",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Boston, MA",
       "address": "",
@@ -140,9 +157,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8184-9370-cb74d3a3f571",
+      "id": "428d508d-cacd-819a-a484-d870cd7e20c1",
       "name": "Your privacy choices",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Boston, MA",
       "address": "",
@@ -158,9 +175,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-816f-883c-fb6df6c7490d",
+      "id": "428d508d-cacd-816f-adb5-d0c14592d56a",
       "name": "Your privacy choices",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Boston, MA",
       "address": "",
@@ -176,34 +193,33 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8136-8a6f-cfe4bf655c6c",
-      "name": "AMA Speakers Session - AWS Cloud Club EventFri, Dec 4 \u00b7 6:00 PM ESTby AWS SBG at Northeastern University - Boston Campus",
-      "date": "2026-11-29",
+      "id": "428d508d-cacd-81d3-a842-f8d334abd058",
+      "name": "Boston Holiday Lights StrollFri, Dec 4 \u00b7 6:30 PM ESTby Boston Random Acts of Connection",
+      "date": "2026-11-30",
       "time": "",
       "location": "Boston, MA",
       "address": "",
       "price": "",
       "description": "",
-      "url": "https://www.meetup.com/aws-sbg-at-northeastern-university-boston-campus/events/317370883/?eventOrigin=city_events_this_weekend",
+      "url": "https://www.meetup.com/boston-random-acts-of-connection/events/317506548/?eventOrigin=city_meet_new_people_events",
       "source": "Meetup",
       "categories": [
-        "Middle Eastern",
-        "Talks & Lectures",
-        "Career & Tech"
+        "South Asian",
+        "Cultural Festival"
       ],
       "latitude": null,
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8124-9fd5-c0ecb7867584",
+      "id": "428d508d-cacd-81a7-8cc8-e3e6544c36b8",
       "name": "SoWa Holiday MarketSun, Dec 6 \u00b7 9:45 AM ESTby Sober & Curious Boston",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Boston, MA",
       "address": "",
       "price": "",
       "description": "",
-      "url": "https://www.meetup.com/sober-curious-circle-boston-south-shore/events/317381884/?eventOrigin=city_events_this_weekend",
+      "url": "https://www.meetup.com/sober-curious-circle-boston-south-shore/events/317381884/?eventOrigin=city_most_popular_event",
       "source": "Meetup",
       "categories": [
         "South Asian",
@@ -214,9 +230,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8160-843d-fc321af107a9",
+      "id": "428d508d-cacd-8150-abfb-cd06a4af7fd2",
       "name": "Boston Holiday Lights WalkWed, Dec 9 \u00b7 5:30 PM ESTby Sober & Curious Boston",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Boston, MA",
       "address": "",
@@ -232,9 +248,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-810e-b24a-fdb6a46a738e",
+      "id": "428d508d-cacd-81b5-b3b9-d5237bc4569e",
       "name": "Davis Museum at Wellesley College reunites century-old Antioch mosaics and artifacts from four U.S. museums",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Davis Museum at Wellesley College",
       "address": "",
@@ -250,9 +266,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-812e-ad9b-e93481337fb2",
+      "id": "428d508d-cacd-8143-986f-e364060ae781",
       "name": "Chinese Calligraphy Workshop",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "zhao art studio",
       "address": "",
@@ -267,9 +283,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-814f-ae70-f8645a3a6077",
+      "id": "428d508d-cacd-8194-9e53-ca8e826bd3fc",
       "name": "Whorl: Vertical Gallery Activation by Debra Fleury",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Umbrella Arts",
       "address": "",
@@ -284,9 +300,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-81e9-9073-e51c3d891462",
+      "id": "428d508d-cacd-81b3-b4ee-d8cf1b257b7f",
       "name": "Yoga Teacher Training 200 Hours (in-person) in Dorchester, MA",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Connected Through Strength",
       "address": "",
@@ -303,9 +319,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-81d9-a8ac-e537c0cda5cc",
+      "id": "428d508d-cacd-8176-a21c-d07d04b2ed50",
       "name": "The Holiday Popup at The Venetian Weymouth",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "The Venetian Weymouth",
       "address": "",
@@ -321,9 +337,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-81a3-b97c-d984e64c937e",
+      "id": "428d508d-cacd-8133-994b-e9595a5a1169",
       "name": "20 Festive Pop-up Bars & Restaurants in Boston to Visit During the 2026 Holiday Season",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Boston",
       "address": "",
@@ -340,9 +356,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8142-a84f-e3f503723d2e",
+      "id": "428d508d-cacd-814b-8dfb-eeeaf0159080",
       "name": "On Location: Drawing the Outdoors",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Harvard Art Museums",
       "address": "",
@@ -358,9 +374,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8126-9385-fdfc261fc0e4",
+      "id": "428d508d-cacd-8168-8bb3-f53b32f9924d",
       "name": "Naughty List Lounge: Holiday Pop-up Experience at The 88 Club | Back Bay",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "The 88 Club",
       "address": "",
@@ -376,9 +392,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-810a-87a3-e983150f4095",
+      "id": "428d508d-cacd-8139-950b-fdb526e36e98",
       "name": "\u201cComposing Color: Paintings by Alma Thomas from the Smithsonian American Art Museum\u201d at SCMA",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Smith College Museum of Art",
       "address": "",
@@ -394,9 +410,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8171-966e-f8cd311be8a1",
+      "id": "428d508d-cacd-8175-87b9-c965363f87b2",
       "name": "Holiday Lights Spectacular",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Roger Williams Park Zoo",
       "address": "",
@@ -412,9 +428,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-81aa-8a1d-cde3a3641426",
+      "id": "428d508d-cacd-819e-8f6d-d26b3379735b",
       "name": "Holiday ZooLights at Stone Zoo",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Stone Zoo",
       "address": "",
@@ -430,9 +446,28 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-81a6-bba9-c2e527736d24",
+      "id": "428d508d-cacd-811f-be81-da418ee8eac6",
+      "name": "Holiday Kingdom in Downtown | 12 Festive Animal Nutcracker Displays",
+      "date": "2026-11-30",
+      "time": "",
+      "location": "Downtown Crossing",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/holiday-kingdom-in-downtown-12-festive-animal-nutcracker-displays",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Theater & Film",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "428d508d-cacd-8178-bf0f-fdd2c0cff71a",
       "name": "Holiday Trellis at Christopher Columbus Park 2026",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Christopher Columbus Park",
       "address": "",
@@ -448,9 +483,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-813f-9ea3-d854eae3c1e5",
+      "id": "428d508d-cacd-8111-a00d-d005a8b0a9c3",
       "name": "Miracle at Kimpton Marlowe Hotel returns this Holiday Season",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Kimpton Marlowe Hotel",
       "address": "",
@@ -466,9 +501,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-81d0-ba4d-c34562ee1e3a",
+      "id": "428d508d-cacd-816c-8605-fa611de29013",
       "name": "Upside Down Holiday Trees at the Liberty Hotel Lobby Bar",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Liberty Hotel",
       "address": "",
@@ -484,9 +519,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8119-b6c2-f31bd7b1d3b8",
+      "id": "428d508d-cacd-81bd-b15b-f2db52b592df",
       "name": "Patriots of Color Exhibition",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "American Ancestors",
       "address": "",
@@ -501,9 +536,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8196-83d8-e7b884db8427",
+      "id": "428d508d-cacd-81f8-a897-f53277315c8e",
       "name": "Pottery Wheel Class | One Time",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Clay Lounge",
       "address": "",
@@ -518,9 +553,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-81fb-ad0e-dbe73db5fbbb",
+      "id": "428d508d-cacd-811c-a641-e328974a9cdd",
       "name": "SWETSTUDIO | Aerial Yoga and Fitness in the South End",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "SWETSTUDIO\u00ae",
       "address": "",
@@ -535,9 +570,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-816d-bd75-d27bb55872e8",
+      "id": "428d508d-cacd-81a8-8823-ecef23a71b58",
       "name": "Castanet Designer Consignment",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Castanet Designer Consignment",
       "address": "",
@@ -552,9 +587,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-81fa-8923-edb1ff369da2",
+      "id": "428d508d-cacd-818f-bdb4-cc865efcc0dd",
       "name": "Sarma: Turkish & Mediterranean Small Plates | Somerville",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Sarma",
       "address": "",
@@ -569,9 +604,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8121-9271-cc71ea020402",
+      "id": "428d508d-cacd-811e-b053-e6e785cb6feb",
       "name": "The Paint Bar: Painting Classes for Work Events | Newton",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "The Paint Bar",
       "address": "",
@@ -587,9 +622,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-81b2-a125-ebaa5aee7ee2",
+      "id": "428d508d-cacd-81a6-9842-d78973ff456d",
       "name": "Dog-Friendly Holiday Pop-up Bar",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Park-9 Dog Bar",
       "address": "",
@@ -605,9 +640,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8188-ac08-ed1680912a07",
+      "id": "428d508d-cacd-81bd-93b7-d120ca3431fa",
       "name": "Whoville Holiday Pop-Up at Park-9",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Park-9",
       "address": "",
@@ -623,9 +658,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8149-885c-e1c836a33498",
+      "id": "428d508d-cacd-8101-916f-caa78f30b877",
       "name": "Mariah Carey's Holiday Bar: Boston, MA",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Tuscan Seaport",
       "address": "",
@@ -641,9 +676,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8179-903f-e71703ed7d34",
+      "id": "428d508d-cacd-8191-939f-e5ab583e7fb6",
       "name": "The Holiday Market at Snowport 2026",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Seaport Common",
       "address": "",
@@ -660,9 +695,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8114-a616-f7ca45ef5d73",
+      "id": "428d508d-cacd-8149-a333-f9bc8409c5e8",
       "name": "Count Orlok's Nightmare Gallery 2026",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Count Orlok's Nightmare Gallery",
       "address": "",
@@ -677,9 +712,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-815b-ab12-dec840fe23e5",
+      "id": "428d508d-cacd-8104-b8f2-dbbb074f59b7",
       "name": "Boston Public Market Holiday Pop-Up Market!",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Boston Public Market",
       "address": "",
@@ -696,9 +731,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-81f6-8cf5-cb1873c72596",
+      "id": "428d508d-cacd-8187-a8e2-ede16f6d5667",
       "name": "The Holiday Shoppes at Tuscan Village: Winter Wonderland & Outdoor Holiday Marketplace",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Tuscan Village",
       "address": "",
@@ -716,9 +751,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8116-848c-e047344cee4b",
+      "id": "428d508d-cacd-81ea-90f2-dc0aad7c8466",
       "name": "BOSTON UGG POP-UP | UGG Brings Holiday Cheer with Special Holiday Experiences",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "UGG",
       "address": "",
@@ -734,9 +769,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8197-88ba-e714cce0c31d",
+      "id": "428d508d-cacd-8112-9ee3-dc6aa603b6a8",
       "name": "On Being Human: Mosaic Meditations by Cynthia Fisher",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Umbrella Arts",
       "address": "",
@@ -752,9 +787,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8176-8301-c91818b5f24c",
+      "id": "428d508d-cacd-81c6-83ac-c91fba73261c",
       "name": "Cooking Class: Sushi Making 101",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Trillium - Fort Point",
       "address": "",
@@ -769,9 +804,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8140-b330-dd422317f90d",
+      "id": "428d508d-cacd-81f6-ad03-d6592a386da8",
       "name": "Scenic RailRiders & Holiday Lights Tour | Concord, NH",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Scenic RailRiders",
       "address": "",
@@ -788,9 +823,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8180-8905-decef3a1a71f",
+      "id": "428d508d-cacd-8151-9700-f1994c5e2473",
       "name": "10+ Holiday Lighting Celebrations Coming to Boston in 2026",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Boston",
       "address": "",
@@ -806,9 +841,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-81b5-a546-e3b0f216e189",
+      "id": "428d508d-cacd-81a3-a01f-ea6e9f340b67",
       "name": "Holiday Food Drive for the Salem Pantry",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Peabody Essex Museum",
       "address": "",
@@ -825,9 +860,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8134-8530-dd58b6686b92",
+      "id": "428d508d-cacd-81f5-aaeb-dae86e8e1c5e",
       "name": "Make a Mosaic Frame or a Piece of Jewelry",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Amy Marks' Mosaic Studio",
       "address": "",
@@ -842,9 +877,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8101-96b8-cc808a544694",
+      "id": "428d508d-cacd-81b0-8b22-e891e2658fbd",
       "name": "EXPERIMENTAL: Exhibition by Courtney Fern",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Hopkinton Center for the Arts",
       "address": "",
@@ -859,9 +894,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-815c-80a5-c25fceb02cd7",
+      "id": "428d508d-cacd-81f4-8512-e9e2c5bd6c10",
       "name": "STEVE ROSENTHAL RETURNS TO PAUL DIETRICH GALLERY WITH NEW PHOTOGRAPHY EXHIBIT: A SYMPHONY IN BRICK",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Paul Dietrich Gallery at CambridgeSeven",
       "address": "",
@@ -876,9 +911,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-81d9-858e-c2dfec621eb8",
+      "id": "428d508d-cacd-81a5-9853-ffeed24bb97a",
       "name": "Exhibition: Life, Liberty, and the Pursuit of Happiness",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "Central Library at Copley Square",
       "address": "",
@@ -893,9 +928,9 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-81a2-b584-e562d4a39429",
+      "id": "428d508d-cacd-81b5-91bf-d581290a06fd",
       "name": "Small Business Weekend Holiday Sale at The Brighton Emporium",
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "",
       "location": "The Brighton Emporium",
       "address": "",
@@ -911,34 +946,86 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-81b6-8a71-ef6112d38e7d",
-      "name": "$10 Commuter Rail Weekends and Holidays",
-      "date": "2026-11-29",
-      "time": "",
-      "location": "Boston",
+      "id": "428d508d-cacd-81d0-9a35-f4c5cad1b1b4",
+      "name": "Figure Drawing",
+      "date": "2026-11-30",
+      "time": "6:30 PM",
+      "location": "Artisans Asylum",
       "address": "",
       "price": "",
       "description": "",
-      "url": "https://www.thebostoncalendar.com/events/10-commuter-rail-weekends-and-holidays--100",
+      "url": "https://www.thebostoncalendar.com/events/figure-drawing--60",
+      "source": "Boston Calendar",
+      "categories": [
+        "Arts & Crafts"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "428d508d-cacd-81a8-8fc8-f4fc8a5ef61c",
+      "name": "Create Turkish Lamps: Reverse Glass Painting & Mosaic Design",
+      "date": "2026-11-30",
+      "time": "6:30 PM",
+      "location": "Wyllo",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/create-turkish-lamps-reverse-glass-painting-mosaic-design--65",
       "source": "Boston Calendar",
       "categories": [
         "South Asian",
-        "Cultural Festival",
+        "Middle Eastern",
+        "Arts & Crafts",
         "Career & Tech"
       ],
       "latitude": null,
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8148-9765-fe659e6bcdc1",
-      "name": "Quincy's 3-Day Holiday Festivities Kick-off",
-      "date": "2026-11-29",
-      "time": "",
-      "location": "Please Check Description for Exact Location",
+      "id": "428d508d-cacd-8131-a5e9-ddf6bf4209a5",
+      "name": "Beginner/Intermediate Adult Hip Hop Dance Class at Urbanity Dance!",
+      "date": "2026-11-30",
+      "time": "6:10 PM",
+      "location": "Urbanity Dance Headquarters",
       "address": "",
       "price": "",
       "description": "",
-      "url": "https://www.thebostoncalendar.com/events/quincy-s-3-day-holiday-festivities-kick-off",
+      "url": "https://www.thebostoncalendar.com/events/beginner-intermediate-adult-hip-hop-dance-class-at-urbanity-dance--12",
+      "source": "Boston Calendar",
+      "categories": [
+        "Music & Dance"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "428d508d-cacd-81ce-879c-ca78e8f7aea7",
+      "name": "Yoga for Creativity",
+      "date": "2026-11-30",
+      "time": "6:00 PM",
+      "location": "The Foundry",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/yoga-for-creativity--5",
+      "source": "Boston Calendar",
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "428d508d-cacd-8138-8a05-fccbceaa4c4a",
+      "name": "2026 Copley Square Holiday Tree Lighting",
+      "date": "2026-11-30",
+      "time": "5:00 PM",
+      "location": "Copley Square",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/copley-square-holiday-tree-lighting",
       "source": "Boston Calendar",
       "categories": [
         "South Asian",
@@ -948,49 +1035,32 @@
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-819a-8b14-c8a6d8f8842b",
-      "name": "QArts Gallery Jazz Series",
-      "date": "2026-11-29",
-      "time": "4:00 PM",
-      "location": "QArts Gallery",
+      "id": "428d508d-cacd-8194-822c-c449e8e5cbd6",
+      "name": "Slow Flow Yoga",
+      "date": "2026-11-30",
+      "time": "12:30 PM",
+      "location": "Fenway Community Center",
       "address": "",
       "price": "",
       "description": "",
-      "url": "https://www.thebostoncalendar.com/events/qarts-gallery-jazz-series--2",
+      "url": "https://www.thebostoncalendar.com/events/slow-flow-yoga--14",
       "source": "Boston Calendar",
       "categories": [
-        "Arts & Crafts"
+        "Sports & Outdoors"
       ],
       "latitude": null,
       "longitude": null
     },
     {
-      "id": "427d508d-cacd-8139-8370-f69e4cc800e6",
-      "name": "Tarot + Art Workshop",
-      "date": "2026-11-29",
-      "time": "3:00 PM",
-      "location": "The Foundry",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/tarot-art-workshop--15",
-      "source": "Boston Calendar",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "427d508d-cacd-8194-bb4d-da2a60c72e55",
+      "id": "428d508d-cacd-8108-98c4-e969d276df6d",
       "name": "PrANA, Pens n\u2019 Paint Art Workshop: An Intuitive Mindfulness Art-Making Experience",
-      "date": "2026-11-29",
-      "time": "2:00 PM",
+      "date": "2026-11-30",
+      "time": "11:00 AM",
       "location": "Boston Figure Art Center",
       "address": "",
       "price": "",
       "description": "",
-      "url": "https://www.thebostoncalendar.com/events/prana-pens-n-paint-art-workshop-an-intuitive-mindfulness-art-making-experience--55",
+      "url": "https://www.thebostoncalendar.com/events/prana-pens-n-paint-art-workshop-an-intuitive-mindfulness-art-making-experience--31",
       "source": "Boston Calendar",
       "categories": [
         "Arts & Crafts",
@@ -998,328 +1068,6 @@
       ],
       "latitude": null,
       "longitude": null
-    },
-    {
-      "id": "427d508d-cacd-8194-89b6-ce38d5ea1993",
-      "name": "Botanical Watercolor Workshop: Paint, Mingle & Vibe at SoWa",
-      "date": "2026-11-29",
-      "time": "1:00 PM",
-      "location": "SoWa Artist Studios",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/paint-byo-sips",
-      "source": "Boston Calendar",
-      "categories": [
-        "Arts & Crafts",
-        "Career & Tech"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "427d508d-cacd-81a7-9e3d-ea3d278586f2",
-      "name": "Coffee+Crafts",
-      "date": "2026-11-29",
-      "time": "1:00 PM",
-      "location": "Boston Fiber Company",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/coffee-crafts--115",
-      "source": "Boston Calendar",
-      "categories": [
-        "Arts & Crafts",
-        "Coffee & Chai"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "427d508d-cacd-819d-a7dc-d1c4aa3b09bc",
-      "name": "That Holiday Feeling- Family Matinee",
-      "date": "2026-11-29",
-      "time": "1:00 PM",
-      "location": "Paris Cabaret Starline Room Dinner Theatre",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/that-holiday-feeling-family-matinee",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "427d508d-cacd-8140-b259-ea87bb0584e9",
-      "name": "The Animal Rescue League of Boston Celebrates the Season with \"Home for the Holidays\" Event",
-      "date": "2026-11-29",
-      "time": "1:00 PM",
-      "location": "ARL's Solomon Family Administration Building in Dedham",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/the-animal-rescue-league-of-boston-celebrates-the-season-with-home-for-the-holidays-event",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "427d508d-cacd-81be-ae62-e3cbb27f3697",
-      "name": "Growing in Compassion, Courage & Resilience: Sunday 11am meditation class",
-      "date": "2026-11-29",
-      "time": "11:00 AM",
-      "location": "Kadampa Meditation Center Boston",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/growing-in-compassion-courage-resilience-sunday-11am-meditation-class--4",
-      "source": "Boston Calendar",
-      "categories": [
-        "Religious"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "427d508d-cacd-81aa-8419-d5d17e52acfa",
-      "name": "Boston Women\u2019s Holiday Market at The Armory",
-      "date": "2026-11-29",
-      "time": "11:00 AM",
-      "location": "Arts at the Armory",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/boston-women-s-holiday-market-at-the-armory--3",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Food & Markets",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "422d508d-cacd-81df-a40d-fa6d14dae07c",
-      "name": "Stabitha's Craft Coven",
-      "date": "2026-11-29",
-      "time": "",
-      "location": "Dani\u2019s Queer Bar",
-      "address": "909 Boylston Street, Boston, MA",
-      "price": "",
-      "description": "Join us for a movie & craft night! This month we're watching Addams Family Values and making Poppets aka pincushion dolls!",
-      "url": "https://www.eventbrite.com/e/stabithas-craft-coven-tickets-2004893354995",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": 42.3484849,
-      "longitude": -71.084338
-    },
-    {
-      "id": "422d508d-cacd-81df-94ea-ca2010803bfa",
-      "name": "Intro to Tango (Dance classes for beginners)",
-      "date": "2026-11-29",
-      "time": "",
-      "location": "Dance Union Studio",
-      "address": "16 Bow Street, Somerville, MA",
-      "price": "",
-      "description": "For Total Beginners, or beginners who wants to LEVEL UP their Tango, and everyone who wants to learn fundamentals in a course of 4 classes",
-      "url": "https://www.eventbrite.com/e/intro-to-tango-dance-classes-for-beginners-tickets-1983638681695",
-      "source": "Eventbrite",
-      "categories": [
-        "Music & Dance"
-      ],
-      "latitude": 42.3807113,
-      "longitude": -71.09720879999999
-    },
-    {
-      "id": "422d508d-cacd-814b-9b0f-dedc26300836",
-      "name": "Master the rhythm, caedencia & steps in 16-week Intensive",
-      "date": "2026-11-29",
-      "time": "",
-      "location": "Ultimate Tango New Location",
-      "address": "349 Washington St, Malden, MA",
-      "price": "",
-      "description": "Summer is a good time to try something you've been thinking about. Eight Thursday evenings and you'll know how to dance Argentine tango.",
-      "url": "https://www.eventbrite.com/e/master-the-rhythm-caedencia-steps-in-16-week-intensive-tickets-1995053208853",
-      "source": "Eventbrite",
-      "categories": [
-        "Music & Dance"
-      ],
-      "latitude": 42.439466,
-      "longitude": -71.071432
-    },
-    {
-      "id": "422d508d-cacd-81ba-9280-dc01bc003495",
-      "name": "St Andrew's Day Whisky Tasting",
-      "date": "2026-11-29",
-      "time": "",
-      "location": "The Haven",
-      "address": "284 Amory Street, Boston, MA",
-      "price": "",
-      "description": "Join us for a post Thanksgiving pre St Andrew's Day event at The Haven. grab a ticket, watch the movie about Bruichladdich!",
-      "url": "https://www.eventbrite.com/e/st-andrews-day-whisky-tasting-tickets-2004863610027",
-      "source": "Eventbrite",
-      "categories": [
-        "South Asian",
-        "Food & Markets",
-        "Cultural Festival"
-      ],
-      "latitude": 42.314388,
-      "longitude": -71.1041114
-    },
-    {
-      "id": "41cd508d-cacd-8133-846a-f758e25c2655",
-      "name": "CUBAN BODY MOVEMENT & TIMBA FUSION WORKSHOP - NOV. 29",
-      "date": "2026-11-29",
-      "time": "",
-      "location": "620 Massachusetts Ave",
-      "address": "620 Massachusetts Avenue, Cambridge, MA",
-      "price": "",
-      "description": "Join Elaine for an afternoon of Cuban Body Movement and Timba Fusion! Sunday, November 29, in Cambridge, MA.",
-      "url": "https://www.eventbrite.com/e/cuban-body-movement-timba-fusion-workshop-nov-29-tickets-2004742838797",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts",
-        "Music & Dance"
-      ],
-      "latitude": 42.3649942,
-      "longitude": -71.1034845
-    },
-    {
-      "id": "41cd508d-cacd-812e-919b-e4fe4b7c4c00",
-      "name": "Tarot  & Art Workshop",
-      "date": "2026-11-29",
-      "time": "",
-      "location": "The Foundry",
-      "address": "101 Rogers Street, Cambridge, MA",
-      "price": "",
-      "description": "Learn the basics about the spiritual practice of tarot through group discussion and hands-on activities including a visual art project.",
-      "url": "https://www.eventbrite.com/e/tarot-art-workshop-tickets-2004823578291",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": 42.3666874,
-      "longitude": -71.0827391
-    },
-    {
-      "id": "41cd508d-cacd-812c-b31c-cc18440f11fb",
-      "name": "The #1 Botanical Watercolor Painting Workshop at SoWa Boston",
-      "date": "2026-11-29",
-      "time": "",
-      "location": "450 Harrison Ave",
-      "address": "450 Harrison Avenue, Boston, MA",
-      "price": "",
-      "description": "Unwind with us in a beginner-friendly watercolor workshop teaching the beauty of botanicals",
-      "url": "https://www.eventbrite.com/e/the-1-botanical-watercolor-painting-workshop-at-sowa-boston-tickets-2003877840564",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts",
-        "Career & Tech"
-      ],
-      "latitude": 42.342671,
-      "longitude": -71.0645701
-    },
-    {
-      "id": "41cd508d-cacd-81b2-bcd3-d4891bf44bd1",
-      "name": "St Andrew's Sunday",
-      "date": "2026-11-29",
-      "time": "",
-      "location": "The Haven",
-      "address": "284 Amory Street, Boston, MA",
-      "price": "",
-      "description": "A celebration of all things Scottish to commemorate St Andrew's Day (a day early!) at Boston's only Scottish home.",
-      "url": "https://www.eventbrite.com/e/st-andrews-sunday-tickets-2004803888398",
-      "source": "Eventbrite",
-      "categories": [
-        "South Asian",
-        "Music & Dance"
-      ],
-      "latitude": 42.314388,
-      "longitude": -71.1041114
-    },
-    {
-      "id": "41ad508d-cacd-8131-9573-d40d6e1159ce",
-      "name": "Moroccan Cooking Class in Melrose \u2014 Chicken Tagine with Mixed Veggies",
-      "date": "2026-11-29",
-      "time": "",
-      "location": "The Kitchen",
-      "address": "1 Hurd Street, Melrose, MA",
-      "price": "",
-      "description": "Cook a real Moroccan chicken tagine in pairs with Chef Adil Zihri, sip mint tea, and share the meal you made.",
-      "url": "https://www.eventbrite.com/e/moroccan-cooking-class-in-melrose-chicken-tagine-with-mixed-veggies-tickets-2004673937712",
-      "source": "Eventbrite",
-      "categories": [
-        "Middle Eastern",
-        "Food & Markets"
-      ],
-      "latitude": 42.4523652,
-      "longitude": -71.0695645
-    },
-    {
-      "id": "41ad508d-cacd-81c7-8f39-f4550a64eab0",
-      "name": "Dog Photos with Santa",
-      "date": "2026-11-29",
-      "time": "",
-      "location": "Fairmont Copley Plaza",
-      "address": "138 Saint James Avenue, Boston, MA",
-      "price": "",
-      "description": "Boston\u2019s most pet-friendly hotel, Fairmont Copley Plaza, is bringing back this festive event for pups!",
-      "url": "https://www.eventbrite.com/e/dog-photos-with-santa-tickets-2003915461088",
-      "source": "Eventbrite",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": 42.349303,
-      "longitude": -71.07628499999998
-    },
-    {
-      "id": "41ad508d-cacd-81b2-89bc-c2d536a41f7f",
-      "name": "Boston Japan Film Festival 2026",
-      "date": "2026-11-29",
-      "time": "",
-      "location": "Ray and Maria Stata Center",
-      "address": "32 Vassar Street, Cambridge, MA",
-      "price": "",
-      "description": "Catch Japanese films and culture in person at Boston Japan Film Festival 2026!",
-      "url": "https://www.eventbrite.com/e/boston-japan-film-festival-2026-tickets-2003533977059",
-      "source": "Eventbrite",
-      "categories": [
-        "South Asian",
-        "Theater & Film",
-        "Cultural Festival"
-      ],
-      "latitude": 42.3616096,
-      "longitude": -71.09063549999999
-    },
-    {
-      "id": "41ad508d-cacd-81ef-8d7e-ee39aa5e2acd",
-      "name": "Japanese Sushi Delight in Boston - Cooking Class in Boston | Cozymeal\u2122",
-      "date": "2026-11-29",
-      "time": "",
-      "location": "Location provided after booking",
-      "address": "Boston, MA",
-      "price": "",
-      "description": "",
-      "url": "https://www.eventbrite.com/e/japanese-sushi-delight-in-boston-cooking-class-in-boston-cozymealtm-tickets-1999310717175",
-      "source": "Eventbrite",
-      "categories": [
-        "South Asian",
-        "Food & Markets"
-      ],
-      "latitude": 42.3537924,
-      "longitude": -71.059132
     },
     {
       "id": "422d508d-cacd-814f-a60e-dfc33b7ff668",
@@ -6252,5 +6000,5 @@
       "longitude": -71.05251179999999
     }
   ],
-  "updated": "2026-11-29T08:32:50.531365"
+  "updated": "2026-11-30T09:44:41.088429"
 }
