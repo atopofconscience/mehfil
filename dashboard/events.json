@@ -1,9 +1,26 @@
 {
   "events": [
     {
-      "id": "430d508d-cacd-8139-ac63-fc81bfac630d",
+      "id": "434d508d-cacd-8187-92d1-d3e31df545df",
+      "name": "Understanding Islam and Muslims",
+      "date": "2026-12-12",
+      "time": "",
+      "location": "MIT Campus, Cambridge, MA",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://calendar.mit.edu/event/copy-of-understanding-islam-and-muslims-8924",
+      "source": "MIT Events",
+      "categories": [
+        "Middle Eastern"
+      ],
+      "latitude": 42.3601,
+      "longitude": -71.0942
+    },
+    {
+      "id": "434d508d-cacd-8184-bcff-eae0171b1e4a",
       "name": "Your privacy choices",
-      "date": "2026-12-08",
+      "date": "2026-12-12",
       "time": "",
       "location": "Boston, MA",
       "address": "",
@@ -18,9 +35,9 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-816b-98d2-d238a54ab813",
+      "id": "434d508d-cacd-81a4-8cc4-f6762763020f",
       "name": "Your privacy choices",
-      "date": "2026-12-08",
+      "date": "2026-12-12",
       "time": "",
       "location": "Boston, MA",
       "address": "",
@@ -35,9 +52,9 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-81d1-bc46-ec38c5af9fd0",
+      "id": "434d508d-cacd-812d-aaaa-ed1ad4b26e72",
       "name": "Your privacy choices",
-      "date": "2026-12-08",
+      "date": "2026-12-12",
       "time": "",
       "location": "Boston, MA",
       "address": "",
@@ -53,9 +70,9 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-815a-8131-df8d8476cd7f",
+      "id": "434d508d-cacd-8168-895a-fa7e332da3cb",
       "name": "Your privacy choices",
-      "date": "2026-12-08",
+      "date": "2026-12-12",
       "time": "",
       "location": "Boston, MA",
       "address": "",
@@ -70,9 +87,9 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-8109-b640-eb640261cff7",
+      "id": "434d508d-cacd-8140-bc07-efcf2a136973",
       "name": "Your privacy choices",
-      "date": "2026-12-08",
+      "date": "2026-12-12",
       "time": "",
       "location": "Boston, MA",
       "address": "",
@@ -88,9 +105,9 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-81a4-be52-d7f3ed79e5d2",
+      "id": "434d508d-cacd-8122-aab4-c260f605f061",
       "name": "Your privacy choices",
-      "date": "2026-12-08",
+      "date": "2026-12-12",
       "time": "",
       "location": "Boston, MA",
       "address": "",
@@ -105,655 +122,9 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-81d6-916d-c655ce9f13e1",
-      "name": "Your privacy choices",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Boston, MA",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.meetup.com/boston-bollywood/events/#",
-      "source": "Meetup",
-      "categories": [
-        "South Asian",
-        "Music & Dance"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-81bc-8a93-e59fe99bfeb0",
-      "name": "Your privacy choices",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Boston, MA",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.meetup.com/boston-desi-social/events/#",
-      "source": "Meetup",
-      "categories": [
-        "South Asian",
-        "Community"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-81a2-8160-f862a155140e",
-      "name": "Your privacy choices",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Boston, MA",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.meetup.com/boston-indian-professionals/events/#",
-      "source": "Meetup",
-      "categories": [
-        "South Asian",
-        "Career & Tech"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-81d4-8b0c-d8989be8ed7a",
-      "name": "Boston Holiday Lights WalkWed, Dec 9 \u00b7 5:30 PM ESTby Sober & Curious Boston",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Boston, MA",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.meetup.com/sober-curious-circle-boston-south-shore/events/317306105/?eventOrigin=city_most_popular_event",
-      "source": "Meetup",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-81bc-aa32-d10e247364cf",
-      "name": "Davis Museum at Wellesley College reunites century-old Antioch mosaics and artifacts from four U.S. museums",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Davis Museum at Wellesley College",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/davis-museum-at-wellesley-college-reunites-century-old-antioch-mosaics-and-artifacts-from-four-u-s-museums",
-      "source": "Boston Calendar",
-      "categories": [
-        "Arts & Crafts",
-        "Career & Tech"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-81b9-a547-f77a711abd65",
-      "name": "Chinese Calligraphy Workshop",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "zhao art studio",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/chinese-calligraphy-workshop",
-      "source": "Boston Calendar",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-81fa-b314-c09b574be6cd",
-      "name": "Whorl: Vertical Gallery Activation by Debra Fleury",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Umbrella Arts",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/whorl-vertical-gallery-activation-by-debra-fleury",
-      "source": "Boston Calendar",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-81ba-9388-ca43ae84def8",
-      "name": "Yoga Teacher Training 200 Hours (in-person) in Dorchester, MA",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Connected Through Strength",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/yoga-teacher-training-200-hours-in-person-in-dorchester-ma",
-      "source": "Boston Calendar",
-      "categories": [
-        "Coffee & Chai",
-        "Sports & Outdoors",
-        "Career & Tech"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-8139-95c5-e35594fceb6e",
-      "name": "The Holiday Popup at The Venetian Weymouth",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "The Venetian Weymouth",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/the-holiday-pop-up-at-the-venetian-weymouth",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-811b-838c-d5280a94fb50",
-      "name": "20 Festive Pop-up Bars & Restaurants in Boston to Visit During the 2026 Holiday Season",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Boston",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/the-13-most-festive-bars-and-restaurants-in-boston-this-holiday-season",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Food & Markets",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-819f-9d33-c3d0e3bbc500",
-      "name": "On Location: Drawing the Outdoors",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Harvard Art Museums",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/on-location-drawing-the-outdoors",
-      "source": "Boston Calendar",
-      "categories": [
-        "Arts & Crafts",
-        "Sports & Outdoors"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-8194-a82f-f3eb71693a0c",
-      "name": "Wusong Wonderland | Holiday Pop-Up at a Cambridge Tiki Bar",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Wusong Road",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/wusong-wonderland-holiday-pop-up-at-a-cambridge-tiki-bar",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-813a-b19d-d71b0b129a0b",
-      "name": "Naughty List Lounge: Holiday Pop-up Experience at The 88 Club | Back Bay",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "The 88 Club",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/naughty-list-lounge-holiday-pop-up-experience-at-the-88-club-back-bay",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-819e-a15c-f99ce1daf5f0",
-      "name": "\u201cComposing Color: Paintings by Alma Thomas from the Smithsonian American Art Museum\u201d at SCMA",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Smith College Museum of Art",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/composing-color-paintings-by-alma-thomas-from-the-smithsonian-american-art-museum-at-scma",
-      "source": "Boston Calendar",
-      "categories": [
-        "Arts & Crafts",
-        "Career & Tech"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-8175-a61c-e09e8504c908",
-      "name": "Holiday Lights Pizza Tour",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Modern Pastry Underground",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/holiday-lights-pizza-tour",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-8165-b406-faf03a7f0a6e",
-      "name": "Holiday Lights Spectacular",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Roger Williams Park Zoo",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/holiday-lights-spectacular--3",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-816d-80ad-c7d003665878",
-      "name": "Holiday ZooLights at Stone Zoo",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Stone Zoo",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/zoolights-at-stone-zoo--3",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-8155-833a-fb9e8b8c2148",
-      "name": "Holiday Kingdom in Downtown | 12 Festive Animal Nutcracker Displays",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Downtown Crossing",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/holiday-kingdom-in-downtown-12-festive-animal-nutcracker-displays",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Theater & Film",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-81ea-abf6-c1dce7fd9be8",
-      "name": "Christmas on Moore Street: 2026 East Boston Holiday Light Display",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Nightmare on Moore Street",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/christmas-on-moore-street-2026-east-boston-holiday-light-display",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Theater & Film",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-8160-b0db-d838466accdd",
-      "name": "Holiday Trellis at Christopher Columbus Park 2026",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Christopher Columbus Park",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/holiday-trellis-at-christopher-columbus-park-2022--2",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-81a0-bb36-ee03924a92c5",
-      "name": "Publico\u2019s Winter Market Holiday Pop-up",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Publico Street Bistro & Garden",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/publico-s-winter-market-holiday-pop-up",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Food & Markets",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-815e-9eb8-fcad0ee7cd66",
-      "name": "Festive Boston: 10+ Homes, Neighborhoods, & Streets Decked Out for the 2026 Holiday Season",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Boston",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/festive-boston-10-homes-neighborhoods-streets-decked-out-for-the-2023-holiday-season",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-819b-a0b9-ef4366cbcb98",
-      "name": "Miracle at Kimpton Marlowe Hotel returns this Holiday Season",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Kimpton Marlowe Hotel",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/miracle-at-kimpton-marlowe-hotel-returns-this-holiday-season",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-819c-bd09-f3ad84774800",
-      "name": "The Toy Shop at Hummingbird Books: A Special Holiday Experience",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Hummingbird Books",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/the-toy-shop-at-hummingbird-books-a-special-holiday-experience",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-81d3-9a88-f7716ff83556",
-      "name": "Upside Down Holiday Trees at the Liberty Hotel Lobby Bar",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Liberty Hotel",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/upside-down-holiday-trees-at-the-liberty-hotel-lobby-bar",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-811c-aedd-e7de0c836fad",
-      "name": "Patriots of Color Exhibition",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "American Ancestors",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/patriots-of-color-exhibition",
-      "source": "Boston Calendar",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-8183-99fb-c66f453ad96a",
-      "name": "Pottery Wheel Class | One Time",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Clay Lounge",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/pottery-wheel-class-one-time",
-      "source": "Boston Calendar",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-813b-91c7-ea11b1d4a371",
-      "name": "SWETSTUDIO | Aerial Yoga and Fitness in the South End",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "SWETSTUDIO\u00ae",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/swetstudio-aerial-yoga-and-fitness-in-the-south-end",
-      "source": "Boston Calendar",
-      "categories": [
-        "Sports & Outdoors"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-815b-8579-f6be84c6729d",
-      "name": "Castanet Designer Consignment",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Castanet Designer Consignment",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/castanet-designer-consignment",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-81c5-8965-fc8f1630adb1",
-      "name": "Sarma: Turkish & Mediterranean Small Plates | Somerville",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Sarma",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/sarma-turkish-mediterranean-small-plates-somerville",
-      "source": "Boston Calendar",
-      "categories": [
-        "Middle Eastern"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-8133-99d7-c412642a0c0a",
-      "name": "The Paint Bar: Painting Classes for Work Events | Newton",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "The Paint Bar",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/the-paint-bar-painting-classes-for-work-events-newton",
-      "source": "Boston Calendar",
-      "categories": [
-        "Arts & Crafts",
-        "Career & Tech"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-815e-b9c5-ca8e50f4a894",
-      "name": "Dog-Friendly Holiday Pop-up Bar",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Park-9 Dog Bar",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/dog-friendly-holiday-pop-up-bar",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-81c8-b6dd-c252dc481285",
-      "name": "Whoville Holiday Pop-Up at Park-9",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Park-9",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/whoville-holiday-pop-up-at-park-9",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-81d6-a66d-d1013f9996d8",
-      "name": "Mariah Carey's Holiday Bar: Boston, MA",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Tuscan Seaport",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/mariah-carey-s-holiday-bar-boston-ma",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-81a1-b4b2-cb032a67df54",
-      "name": "The Holiday Market at Snowport 2026",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Seaport Common",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/the-holiday-market-at-snowport",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Food & Markets",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-8105-bda7-dabdcea1dad4",
-      "name": "Count Orlok's Nightmare Gallery 2026",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Count Orlok's Nightmare Gallery",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/count-orlok-s-nightmare-gallery-2022",
-      "source": "Boston Calendar",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-8127-9229-c459912f8841",
+      "id": "434d508d-cacd-8133-a400-fa5182a42883",
       "name": "Prezza Brings Holiday Lunches and a Special \u2018Feast of the Seven Fishes\u2019 to Boston\u2019s North End Every Friday and Saturday in December",
-      "date": "2026-12-08",
+      "date": "2026-12-12",
       "time": "",
       "location": "Prezza",
       "address": "",
@@ -769,9 +140,9 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-818a-a830-dfaac4ee0f35",
+      "id": "434d508d-cacd-813d-a8c7-d3e03610350c",
       "name": "BYOB Holiday Lights Trolley Tours - Boston",
-      "date": "2026-12-08",
+      "date": "2026-12-12",
       "time": "",
       "location": "The Bebop ---- or------ A.T. O'Keefe's",
       "address": "",
@@ -787,9 +158,9 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-81d9-8577-d23f73571b1c",
+      "id": "434d508d-cacd-81c4-b978-c4428a110f19",
       "name": "Holiday Pops at Symphony Hall",
-      "date": "2026-12-08",
+      "date": "2026-12-12",
       "time": "",
       "location": "Boston Symphony Hall",
       "address": "",
@@ -805,9 +176,9 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-8152-a758-e3b4f09e0316",
+      "id": "434d508d-cacd-815d-a141-c6bee8166287",
       "name": "Boston Public Market Holiday Pop-Up Market!",
-      "date": "2026-12-08",
+      "date": "2026-12-12",
       "time": "",
       "location": "Boston Public Market",
       "address": "",
@@ -824,9 +195,9 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-81ba-a466-c1cae8360d8f",
+      "id": "434d508d-cacd-8192-8d48-fbde885d4c22",
       "name": "The Holiday Shoppes at Tuscan Village: Winter Wonderland & Outdoor Holiday Marketplace",
-      "date": "2026-12-08",
+      "date": "2026-12-12",
       "time": "",
       "location": "Tuscan Village",
       "address": "",
@@ -844,9 +215,9 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-815b-bcad-de5691ad1cf5",
+      "id": "434d508d-cacd-818d-aaf4-d710f5a50e46",
       "name": "BOSTON UGG POP-UP | UGG Brings Holiday Cheer with Special Holiday Experiences",
-      "date": "2026-12-08",
+      "date": "2026-12-12",
       "time": "",
       "location": "UGG",
       "address": "",
@@ -862,9 +233,27 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-8181-8682-f36f86332079",
+      "id": "434d508d-cacd-81db-b3d3-f3a432ac0827",
+      "name": "The Nutcracker Suite Holiday Pop Up",
+      "date": "2026-12-12",
+      "time": "",
+      "location": "The Greatest Bar",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/the-nutcracker-suite-holiday-pop-up",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8112-92aa-da33cd1f5a08",
       "name": "JP Holiday Light Show",
-      "date": "2026-12-08",
+      "date": "2026-12-12",
       "time": "",
       "location": "First Baptist Church",
       "address": "",
@@ -880,9 +269,46 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-8108-8135-d23f68d0eeba",
+      "id": "434d508d-cacd-818d-821c-caf7afa4f2c2",
+      "name": "Harvard Square Holiday Fair",
+      "date": "2026-12-12",
+      "time": "",
+      "location": "Crimson Galleria",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/harvard-square-holiday-fair--11",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Cultural Festival",
+        "Career & Tech"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-816e-b674-d530987a95d6",
+      "name": "Feet of Clay Holiday Show and Sale 2026",
+      "date": "2026-12-12",
+      "time": "",
+      "location": "Feet of Clay Pottery",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/feet-of-clay-holiday-show-and-sale-2026",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-81df-9bbf-db6bd086628b",
       "name": "Sudbury Art Association 17th Annual Holiday Market",
-      "date": "2026-12-08",
+      "date": "2026-12-12",
       "time": "",
       "location": "29 Sudbury Building#1",
       "address": "",
@@ -900,9 +326,9 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-8175-ab80-d38e78cffc6a",
+      "id": "434d508d-cacd-8142-908b-e58a07ff85fe",
       "name": "On Being Human: Mosaic Meditations by Cynthia Fisher",
-      "date": "2026-12-08",
+      "date": "2026-12-12",
       "time": "",
       "location": "Umbrella Arts",
       "address": "",
@@ -918,9 +344,9 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-810c-a374-c9c9d0cfb770",
+      "id": "434d508d-cacd-81e8-b5f6-dc9a8119a528",
       "name": "Cooking Class: Sushi Making 101",
-      "date": "2026-12-08",
+      "date": "2026-12-12",
       "time": "",
       "location": "Trillium - Fort Point",
       "address": "",
@@ -935,9 +361,9 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-816c-94a5-d0903884c871",
+      "id": "434d508d-cacd-8116-8df2-d659c953358c",
       "name": "Scenic RailRiders & Holiday Lights Tour | Concord, NH",
-      "date": "2026-12-08",
+      "date": "2026-12-12",
       "time": "",
       "location": "Scenic RailRiders",
       "address": "",
@@ -954,9 +380,9 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-81cd-82f3-fc09c0f00faa",
+      "id": "434d508d-cacd-81f8-b9c4-f37fbd962959",
       "name": "Evening Holiday Art Shopping Experience:  Feel The Art. The Energy. The Taste!",
-      "date": "2026-12-08",
+      "date": "2026-12-12",
       "time": "",
       "location": "The Hidden Art Gallery",
       "address": "",
@@ -973,9 +399,9 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-81c3-a520-c2191ac8ae98",
+      "id": "434d508d-cacd-8187-a592-e679e18a4869",
       "name": "AVRA ESTIATORIO BRINGS THE HOLIDAY SPIRIT TO BOSTON WITH SPECIAL DECEMBER HOLIDAY LUNCH",
-      "date": "2026-12-08",
+      "date": "2026-12-12",
       "time": "",
       "location": "Avra Estiatoro",
       "address": "",
@@ -991,9 +417,64 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-814c-8252-e01221b7ed29",
+      "id": "434d508d-cacd-81ed-9f27-fcb41aafe1ea",
+      "name": "Holiday Pops in Concord, MA",
+      "date": "2026-12-12",
+      "time": "",
+      "location": "Umbrella Arts",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/holiday-pops-in-concord-ma",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8152-99d6-e1e76a85b5f0",
+      "name": "HoliDia Market",
+      "date": "2026-12-12",
+      "time": "",
+      "location": "New Dia Fenway",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/holidia-market--4",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Food & Markets",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-814e-8860-cf6bc564d7e2",
+      "name": "Almost Perfect Glass Holiday Sale!",
+      "date": "2026-12-12",
+      "time": "",
+      "location": "Almost Perfect Glass",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/almost-perfect-glass-holiday-sale--3",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8127-a87a-f65bc7cea502",
       "name": "View Boston's Holiday Wellness Series",
-      "date": "2026-12-08",
+      "date": "2026-12-12",
       "time": "",
       "location": "View Boston",
       "address": "",
@@ -1009,9 +490,9 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-816e-a6e6-f16a1310c4d9",
+      "id": "434d508d-cacd-812d-8a4d-ebb9c83a224b",
       "name": "Mudflat Holiday Pottery Sale",
-      "date": "2026-12-08",
+      "date": "2026-12-12",
       "time": "",
       "location": "Mudflat Studio",
       "address": "",
@@ -1028,15 +509,94 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-8173-acad-da67faaace0c",
-      "name": "10+ Holiday Lighting Celebrations Coming to Boston in 2026",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Boston",
+      "id": "434d508d-cacd-81d7-833c-de150a3f8bd2",
+      "name": "the L club: Holiday Reset | Boston LGBTQ+ Holiday Dance Party",
+      "date": "2026-12-12",
+      "time": "9:30 PM",
+      "location": "nath\u00e1lie wine bar",
       "address": "",
       "price": "",
       "description": "",
-      "url": "https://www.thebostoncalendar.com/events/8-holiday-tree-lighting-ceremonies-around-boston",
+      "url": "https://www.thebostoncalendar.com/events/the-l-club-holiday-reset-boston-lgbtq-holiday-dance-party",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Arts & Crafts",
+        "Music & Dance",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-811b-87be-c3a02cc3dad1",
+      "name": "Holiday Swing Dance and Potluck with The Love Dogs",
+      "date": "2026-12-12",
+      "time": "8:00 PM",
+      "location": "Swing City",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/holiday-swing-dance-and-potluck-with-the-love-dogs",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Music & Dance",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8167-a04a-fb484e0fc9e3",
+      "name": "19-Piece Compaq Big Band w/ Guest Vocalist Julia Danielle at Andres Institute Holiday Fundraiser Concert",
+      "date": "2026-12-12",
+      "time": "7:00 PM",
+      "location": "Andres Institute of Art",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/19-piece-compaq-big-band-w-guest-vocalist-julia-danielle-at-andres-institute-holiday-fundraiser-concert",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Music & Dance",
+        "Cultural Festival",
+        "Career & Tech"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8168-9419-ebd4ead676ac",
+      "name": "Holiday Concert with Harvey Reid and Joyce Andersen",
+      "date": "2026-12-12",
+      "time": "7:00 PM",
+      "location": "First Parish in Waltham",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/holiday-concert-with-harvey-reid-and-joyce-andersen--4",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Middle Eastern",
+        "Music & Dance",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8195-8bb9-f0816e9b0ab8",
+      "name": "2026 Holiday Drone Shows on Boston Common",
+      "date": "2026-12-12",
+      "time": "6:00 PM",
+      "location": "Boston Common",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/2026-holiday-drone-shows-on-boston-common--2",
       "source": "Boston Calendar",
       "categories": [
         "South Asian",
@@ -1046,18 +606,128 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-810a-8ad9-fdde0b4b36d9",
-      "name": "Beacon Hill Books & Cafe Holiday Tea",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Beacon Hill Books & Cafe",
+      "id": "434d508d-cacd-818e-b901-ebf72c620cd8",
+      "name": "Holiday trip From Boston: Night Lights at New England Botanic Garden",
+      "date": "2026-12-12",
+      "time": "5:00 PM",
+      "location": "New England Botanic Gardens at Tower Hill",
       "address": "",
       "price": "",
       "description": "",
-      "url": "https://www.thebostoncalendar.com/events/beacon-hill-books-cafe-holiday-tea--10",
+      "url": "https://www.thebostoncalendar.com/events/holiday-trip-from-boston-night-lights-at-new-england-botanic-garden--2",
       "source": "Boston Calendar",
       "categories": [
         "South Asian",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8152-9abc-eab9af25ef94",
+      "name": "Holiday Pops with the Firebird Pops Orchestra",
+      "date": "2026-12-12",
+      "time": "5:00 PM",
+      "location": "Umbrella Arts (Main Stage Theater)",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/holiday-pops-with-the-firebird-pops-orchestra--3",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8178-ac7f-cf7def928387",
+      "name": "Holiday Paint & Sip",
+      "date": "2026-12-12",
+      "time": "5:00 PM",
+      "location": "The Boston Figure",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/holiday-paint-sip",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Cultural Festival",
+        "Career & Tech"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-81a6-8f91-d76d3c2f1b77",
+      "name": "FREE Pottery Event | Nightlight Play With Clay | Hand Building",
+      "date": "2026-12-12",
+      "time": "4:00 PM",
+      "location": "The Clay Table",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/free-pottery-event-nightlight-play-with-clay-hand-building",
+      "source": "Boston Calendar",
+      "categories": [
+        "Arts & Crafts",
+        "Theater & Film"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8179-94e7-c7bfe6edf27c",
+      "name": "Historic Holiday Strolls",
+      "date": "2026-12-12",
+      "time": "3:30 PM",
+      "location": "Boston Common Visitor Information Center",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/historic-holiday-strolls--21",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-819f-9e0d-feeff7f28e40",
+      "name": "Great Brewery Bake Off - Holiday Edition",
+      "date": "2026-12-12",
+      "time": "3:00 PM",
+      "location": "Lamplighter Brewing Co. - Broadway",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/great-brewery-bake-off-holiday-edition",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8128-be85-d6f1a7dc2974",
+      "name": "Ula Cafe Holiday Market",
+      "date": "2026-12-12",
+      "time": "3:00 PM",
+      "location": "Ula Cafe",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/ula-cafe-holiday-market--2",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Food & Markets",
         "Coffee & Chai",
         "Cultural Festival"
       ],
@@ -1065,88 +735,15 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-8103-bc14-f46c73cc041e",
-      "name": "Holiday Spectacular: Nutcracker Suite with Diamond Cut Big Band",
-      "date": "2026-12-08",
-      "time": "8:00 PM",
-      "location": "Berklee Performance Center",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/holiday-spectacular-nutcracker-suite-with-diamond-cut-big-band",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-819f-879a-d0d3d8a844c5",
-      "name": "YOUR PLACE FOR THE HOLIDAYS Trae Sheehan and Diana Daniels at City Winery Haymarket Lounge",
-      "date": "2026-12-08",
-      "time": "7:30 PM",
-      "location": "City Winery Boston",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/your-place-for-the-holidays-trae-sheehan-and-diana-daniels-at-city-winery-haymarket-lounge",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Food & Markets",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-8148-8878-cc91f2d4a2c2",
-      "name": "Beacon Hill Women's Forum Holiday Party",
-      "date": "2026-12-08",
-      "time": "7:00 PM",
-      "location": "Union Club",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/beacon-hill-women-s-forum-holiday-party--2",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Arts & Crafts",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-817e-96e9-d4c4e902fc9a",
-      "name": "Figure Drawing",
-      "date": "2026-12-08",
-      "time": "6:30 PM",
-      "location": "Kathryn Schultz Gallery",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/figure-drawing--54",
-      "source": "Boston Calendar",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-8104-8c0e-dd0c243688e4",
+      "id": "434d508d-cacd-8172-8637-e5863b02afb0",
       "name": "Create Turkish Lamps: Reverse Glass Painting & Mosaic Design",
-      "date": "2026-12-08",
-      "time": "6:30 PM",
+      "date": "2026-12-12",
+      "time": "2:30 PM",
       "location": "Wyllo",
       "address": "",
       "price": "",
       "description": "",
-      "url": "https://www.thebostoncalendar.com/events/create-turkish-lamps-reverse-glass-painting-mosaic-design--67",
+      "url": "https://www.thebostoncalendar.com/events/create-turkish-lamps-reverse-glass-painting-mosaic-design--68",
       "source": "Boston Calendar",
       "categories": [
         "South Asian",
@@ -1158,15 +755,305 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-81fd-b9ea-f9e0644610ad",
-      "name": "The Elliot Roth & Karen Mack Superfun Boston Holiday Thing!",
-      "date": "2026-12-08",
-      "time": "6:30 PM",
+      "id": "434d508d-cacd-81bf-bcea-f82027f12751",
+      "name": "Kendall Square Annual Holiday On Ice Show 2026",
+      "date": "2026-12-12",
+      "time": "2:00 PM",
+      "location": "Skate at Canal District Kendall",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/kendall-square-annual-holiday-on-ice-show-2026",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8139-bdbe-c37fb35ac43f",
+      "name": "Felt Stocking: FAMILY Workshop",
+      "date": "2026-12-12",
+      "time": "2:00 PM",
+      "location": "Hipstitch",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/felt-stocking-family-workshop--2",
+      "source": "Boston Calendar",
+      "categories": [
+        "Arts & Crafts"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8119-97f4-f963a0657f52",
+      "name": "Create Your Own Holiday Gifts",
+      "date": "2026-12-12",
+      "time": "2:00 PM",
+      "location": "The Hidden Art Gallery",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/create-your-own-holiday-gifts--2",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8124-97df-ca88f3a9dc9e",
+      "name": "Make Your Own Bag: Beginner Bag-Making Workshop",
+      "date": "2026-12-12",
+      "time": "2:00 PM",
+      "location": "Artisans Asylum",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/make-your-own-bag-beginner-bag-making-workshop--2",
+      "source": "Boston Calendar",
+      "categories": [
+        "Arts & Crafts"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8151-a27f-fc9c6b7c05b0",
+      "name": "Design Your Own Polymer Clay Jewelry & Charms",
+      "date": "2026-12-12",
+      "time": "2:00 PM",
+      "location": "Artisans Asylum",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/design-your-own-polymer-clay-jewelry-charms--2",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-81fc-a226-fd1ae607d51f",
+      "name": "Seaport Holiday Stroll 2026",
+      "date": "2026-12-12",
+      "time": "1:00 PM",
+      "location": "Seaport Boston",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/seaport-holiday-stroll-2026",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8159-b976-ff8cfda43fcc",
+      "name": "Holiday Pops with the Firebird Pops Orchestra",
+      "date": "2026-12-12",
+      "time": "1:00 PM",
+      "location": "Umbrella Arts (Main Stage Theater)",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/holiday-pops-with-the-firebird-pops-orchestra--2",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8197-a6a9-d88fcfbed1a8",
+      "name": "Seaport Holiday Stroll",
+      "date": "2026-12-12",
+      "time": "1:00 PM",
+      "location": "Seaport",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/seaport-holiday-stroll",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8115-85ef-cb14d97d8419",
+      "name": "Animal Stories from the Past: Teen Saturdays Workshop",
+      "date": "2026-12-12",
+      "time": "1:00 PM",
+      "location": "Peabody Museum of Archaeology & Ethnology",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/animal-stories-from-the-past-teen-saturdays-workshop",
+      "source": "Boston Calendar",
+      "categories": [
+        "Arts & Crafts"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-81f4-880e-cf72cfc9f78b",
+      "name": "The Great Holiday Celebration! A Tufts University Wind Ensemble Holiday Pops",
+      "date": "2026-12-12",
+      "time": "1:00 PM",
+      "location": "Granoff Music Center, Distler Performance Hall",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/the-great-holiday-music-parade-a-tufts-university-wind-ensemble-holiday-pops",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8148-babe-f9abb027c616",
+      "name": "Holiday Cookie Baking Party *In-Person*",
+      "date": "2026-12-12",
+      "time": "1:00 PM",
+      "location": "CCAE",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/holiday-cookie-baking-party",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Arts & Crafts",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-81d5-b740-d33428822b23",
+      "name": "Yoga and Qigong: The Dance of Heaven and Earth",
+      "date": "2026-12-12",
+      "time": "12:00 PM",
+      "location": "The Arlington Center",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/yoga-and-qigong-the-dance-of-heaven-and-earth",
+      "source": "Boston Calendar",
+      "categories": [
+        "Arts & Crafts",
+        "Sports & Outdoors",
+        "Music & Dance"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8195-a1dc-e96837bbd58c",
+      "name": "Holiday Market | Pottery & Art Sale | Open Studio Show",
+      "date": "2026-12-12",
+      "time": "12:00 PM",
+      "location": "The Clay Table",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/holiday-market-pottery-art-sale-open-studio-show",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Arts & Crafts",
+        "Food & Markets",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-81d9-b6a2-f92a1f7bda07",
+      "name": "Somerville Art Fair | December Holiday Art Fair at Bow Market",
+      "date": "2026-12-12",
+      "time": "12:00 PM",
+      "location": "Bow Market",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/somerville-art-fair-december-holiday-art-fair-at-bow-market",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Arts & Crafts",
+        "Food & Markets",
+        "Cultural Festival",
+        "Career & Tech"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-81e5-afd6-e7737f8add11",
+      "name": "Exhibition Tour: On Location: Drawing the Outdoors",
+      "date": "2026-12-12",
+      "time": "12:00 PM",
+      "location": "Harvard Art Museums",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/exhibition-tour-on-location-drawing-the-outdoors--3",
+      "source": "Boston Calendar",
+      "categories": [
+        "Arts & Crafts",
+        "Sports & Outdoors"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8191-b59e-c7e8f4186457",
+      "name": "Needle-Felted Ornament Workshop",
+      "date": "2026-12-12",
+      "time": "12:00 PM",
+      "location": "Artisans Asylum",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/needle-felted-ornament-workshop",
+      "source": "Boston Calendar",
+      "categories": [
+        "Arts & Crafts"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-819d-858c-dbedbac62af9",
+      "name": "Hope for the Holidays - The Wintry Mix Edition",
+      "date": "2026-12-12",
+      "time": "11:30 AM",
       "location": "Club Cafe",
       "address": "",
       "price": "",
       "description": "",
-      "url": "https://www.thebostoncalendar.com/events/the-elliot-roth-karen-mack-superfun-boston-holiday-thing",
+      "url": "https://www.thebostoncalendar.com/events/hope-for-the-holidays-the-wintry-mix-edition",
       "source": "Boston Calendar",
       "categories": [
         "South Asian",
@@ -1176,1726 +1063,437 @@
       "longitude": null
     },
     {
-      "id": "430d508d-cacd-81ab-aca2-e7f670946baa",
-      "name": "\"Feeling Right\" Exhibition Opening and Performance",
-      "date": "2026-12-08",
-      "time": "6:30 PM",
-      "location": "Central Square Branch of the Cambridge Public Library",
+      "id": "434d508d-cacd-81a7-862b-f812b38fcc99",
+      "name": "Station Street Studios Holiday Market - Weekend 1",
+      "date": "2026-12-12",
+      "time": "11:00 AM",
+      "location": "Station St. Studios",
       "address": "",
       "price": "",
       "description": "",
-      "url": "https://www.thebostoncalendar.com/events/feeling-right-exhibition-opening-and-performance",
+      "url": "https://www.thebostoncalendar.com/events/station-street-studios-holiday-market-weekend-1",
       "source": "Boston Calendar",
-      "categories": [
-        "Arts & Crafts",
-        "Music & Dance"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-81aa-846c-e34ca374c1b6",
-      "name": "Hammer Textured Rings Workshop",
-      "date": "2026-12-08",
-      "time": "6:00 PM",
-      "location": "The Boston Figure",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/hammer-textured-rings-workshop--2",
-      "source": "Boston Calendar",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-81f2-b682-d6e27d6f9235",
-      "name": "Day 8: Holiday Piano Bar",
-      "date": "2026-12-08",
-      "time": "6:00 PM",
-      "location": "Lord Hobo Brewing Company",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/holiday-piano-bar",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-81da-8b80-f51d0e7c9ff4",
-      "name": "Charlestown\u2019s Holiday Night Out",
-      "date": "2026-12-08",
-      "time": "5:00 PM",
-      "location": "Downtown Charlestown",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/charlestown-s-holiday-night-out",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-81c7-937b-c47d02f29fd7",
-      "name": "Celebrate the Holidays at the Connector Bar at Winthrop Center",
-      "date": "2026-12-08",
-      "time": "4:00 PM",
-      "location": "The Lineup",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/celebrate-the-holidays-at-the-connector-bar-at-winthrop-center--2",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-81a0-adb3-fe3842d86521",
-      "name": "Pressed Flower Ornament Workshop - Make Two Ornaments!",
-      "date": "2026-12-08",
-      "time": "3:30 PM",
-      "location": "Wyllo",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/pressed-flower-ornament-workshop-make-two-ornaments--6",
-      "source": "Boston Calendar",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-811a-ad3e-db81f2d183ec",
-      "name": "Tots in the Kitchen \u2013 Holiday Helpers",
-      "date": "2026-12-08",
-      "time": "10:00 AM",
-      "location": "Powisset Farm",
-      "address": "",
-      "price": "",
-      "description": "",
-      "url": "https://www.thebostoncalendar.com/events/tots-in-the-kitchen-holiday-helpers",
-      "source": "Boston Calendar",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": null,
-      "longitude": null
-    },
-    {
-      "id": "430d508d-cacd-8139-8dd9-d78e8ecb6df2",
-      "name": "MELT: Cacao + Slow Flow an evening of gentle movement",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "La Lune Healing",
-      "address": "90 Pond Street, Fall River, MA",
-      "price": "",
-      "description": "A Monthly Gently movement class",
-      "url": "https://www.eventbrite.com/e/melt-cacao-slow-flow-an-evening-of-gentle-movement-tickets-2005207024188",
-      "source": "Eventbrite",
-      "categories": [
-        "Sports & Outdoors"
-      ],
-      "latitude": 41.7028292,
-      "longitude": -71.1617473
-    },
-    {
-      "id": "430d508d-cacd-81c8-8f23-d58e8e003780",
-      "name": "Zen Service - Tuesday Evening Practice",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "64 Beacon St",
-      "address": "64 Beacon Street, Boston, MA",
-      "price": "",
-      "description": "Join GBZC's Tuesday evening practice  in person or online.",
-      "url": "https://www.eventbrite.com/e/zen-service-tuesday-evening-practice-tickets-1999735450564",
-      "source": "Eventbrite",
-      "categories": [
-        "Religious"
-      ],
-      "latitude": 42.3565604,
-      "longitude": -71.0691212
-    },
-    {
-      "id": "430d508d-cacd-810c-8789-c57f23c7527b",
-      "name": "Evening Meditation",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Brahma Kumaris Learning Center for Peace",
-      "address": "75 Common St., Watertown, MA",
-      "price": "",
-      "description": "Unwind and find your calm with a evening Meditation session to clear your mind and relax.",
-      "url": "https://www.eventbrite.com/e/evening-meditation-tickets-1984719423222",
-      "source": "Eventbrite",
-      "categories": [
-        "Religious"
-      ],
-      "latitude": 42.370725,
-      "longitude": -71.17875600000002
-    },
-    {
-      "id": "430d508d-cacd-810f-80fe-f34b80775f79",
-      "name": "Sip & Scented Candle Workshops x Project: Pop-Up Brookline",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "440 Harvard St",
-      "address": "440 Harvard Street, Brookline, MA",
-      "price": "",
-      "description": "Blend your own fragrances, DIY awesome soy candles & room sprays, create community, and sip on something delicious! In Brookline, MA!",
-      "url": "https://www.eventbrite.com/e/sip-scented-candle-workshops-x-project-pop-up-brookline-tickets-2005168102773",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": 42.34601900000001,
-      "longitude": -71.1280712
-    },
-    {
-      "id": "430d508d-cacd-816f-a84b-f6dd836db893",
-      "name": "December Weekly Gingerbread House Decorating",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "The Lansdowne Pub",
-      "address": "9 Lansdowne St, Boston, MA",
-      "price": "",
-      "description": "Join us each Tuesday this December to build and decorate festive gingerbread houses\u2014fun for all ages!",
-      "url": "https://www.eventbrite.com/e/december-weekly-gingerbread-house-decorating-tickets-1997858853612",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": 42.3471811,
-      "longitude": -71.0949565
-    },
-    {
-      "id": "430d508d-cacd-815b-920e-c1b21e37e675",
-      "name": "Tool Training: Black Cat Labs 90W Laser Cutter",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Artisan's Asylum",
-      "address": "96 Holton Street, Boston, MA",
-      "price": "",
-      "description": "Learn to harness the power of lasers to cut or engrave nearly anything you can draw on a computer into wood, acrylic, and more.",
-      "url": "https://www.eventbrite.com/e/tool-training-black-cat-labs-90w-laser-cutter-tickets-1999727721446",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts",
-        "Career & Tech"
-      ],
-      "latitude": 42.3598794,
-      "longitude": -71.1379218
-    },
-    {
-      "id": "430d508d-cacd-8186-9466-f5c8c5aad57f",
-      "name": "Sensual Bachata | Level 1 - First Class is 50% OFF",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Moves & Vibes Dance and Entertainment Co",
-      "address": "44 Fifth street, Cambridge, MA",
-      "price": "",
-      "description": "Come and try Sensual Bachata Level 1!",
-      "url": "https://www.eventbrite.com/e/sensual-bachata-level-1-first-class-is-50-off-tickets-2002348299666",
-      "source": "Eventbrite",
-      "categories": [
-        "Music & Dance"
-      ],
-      "latitude": 42.37165,
-      "longitude": -71.0829
-    },
-    {
-      "id": "430d508d-cacd-8150-b104-c7ae9b0fc270",
-      "name": "Blues Dance Lesson and Social - Bluesy Tuesy",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "504 Medford St",
-      "address": "504 Medford Street, Somerville, MA",
-      "price": "",
-      "description": "Bluesy Tuesy is a friendly weekly social partner dance held on Tuesdays in Magoun Square at NESFA (504 Medford St, Somerville, MA).",
-      "url": "https://www.eventbrite.com/e/blues-dance-lesson-and-social-bluesy-tuesy-tickets-1974526136828",
-      "source": "Eventbrite",
-      "categories": [
-        "Music & Dance",
-        "Community"
-      ],
-      "latitude": 42.395988,
-      "longitude": -71.1035144
-    },
-    {
-      "id": "430d508d-cacd-8188-891e-c545360f959e",
-      "name": "Pottery Class For Kids - South Boston",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "33 A St",
-      "address": "33 A Street, Boston, MA",
-      "price": "",
-      "description": "Learn wheel throwing or hand-building with an experienced instructor in this Boston pottery class!",
-      "url": "https://www.eventbrite.com/e/pottery-class-for-kids-south-boston-tickets-2002452323805",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": 42.3411481,
-      "longitude": -71.0560512
-    },
-    {
-      "id": "430d508d-cacd-8170-a779-c05c7cd49010",
-      "name": "Private Party with Pottery Class PLUS - South Boston",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "33 A St",
-      "address": "33 A Street, Boston, MA",
-      "price": "",
-      "description": "Your birthday party/corporate event/kids party! Have an experience of pottery together! Create a painted functional crockery items",
-      "url": "https://www.eventbrite.com/e/private-party-with-pottery-class-plus-south-boston-tickets-2002451840359",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": 42.3411481,
-      "longitude": -71.0560512
-    },
-    {
-      "id": "430d508d-cacd-8100-a98e-d478fcde6f51",
-      "name": "Kids' Pottery + Painting Party - South Boston",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "33 A St",
-      "address": "33 A Street, Boston, MA",
-      "price": "",
-      "description": "Your kids birthday party! Have an experience of pottery together!",
-      "url": "https://www.eventbrite.com/e/kids-pottery-painting-party-south-boston-tickets-2002453521387",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts",
-        "Career & Tech"
-      ],
-      "latitude": 42.3411481,
-      "longitude": -71.0560512
-    },
-    {
-      "id": "430d508d-cacd-817d-8f10-dd7d5f1bccce",
-      "name": "Private Party with Pottery Class - South Boston",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "33 A St",
-      "address": "33 A Street, Boston, MA",
-      "price": "",
-      "description": "Your birthday party/corporate event/kids party! Have an experience of pottery together!",
-      "url": "https://www.eventbrite.com/e/private-party-with-pottery-class-south-boston-tickets-2002451395027",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": 42.3411481,
-      "longitude": -71.0560512
-    },
-    {
-      "id": "430d508d-cacd-81ac-bab2-d9309b6e97df",
-      "name": "Pottery + Painting Class For Kids - South Boston",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "33 A St",
-      "address": "33 A Street, Boston, MA",
-      "price": "",
-      "description": "Learn wheel throwing or hand-building with an experienced instructor in this Boston pottery class! Get a painted functional crockery item!",
-      "url": "https://www.eventbrite.com/e/pottery-painting-class-for-kids-south-boston-tickets-2002452732026",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts",
-        "Career & Tech"
-      ],
-      "latitude": 42.3411481,
-      "longitude": -71.0560512
-    },
-    {
-      "id": "430d508d-cacd-815e-b782-e404e2e6f4a7",
-      "name": "Kids' Pottery Party - South Boston",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "33 A St",
-      "address": "33 A Street, Boston, MA",
-      "price": "",
-      "description": "Your kids birthday party! Have an experience of pottery together!",
-      "url": "https://www.eventbrite.com/e/kids-pottery-party-south-boston-tickets-2002453116175",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": 42.3411481,
-      "longitude": -71.0560512
-    },
-    {
-      "id": "430d508d-cacd-81ef-9402-e0ea0a7d554f",
-      "name": "Love and Clay: Couple's Pottery Class PLUS - South Boston",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "33 A St",
-      "address": "33 A Street, Boston, MA",
-      "price": "",
-      "description": "Surprise your significant other with an unusual and creative activity for your date! Create a painted functional crockery item together!",
-      "url": "https://www.eventbrite.com/e/love-and-clay-couples-pottery-class-plus-south-boston-tickets-2002450883497",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": 42.3411481,
-      "longitude": -71.0560512
-    },
-    {
-      "id": "430d508d-cacd-8152-b8f8-e810cc086bb3",
-      "name": "One-time Pottery Class - South Boston",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "33 A St",
-      "address": "33 A Street, Boston, MA",
-      "price": "",
-      "description": "Learn wheel throwing or hand-building with an experienced instructor in this Boston pottery class!",
-      "url": "https://www.eventbrite.com/e/one-time-pottery-class-south-boston-tickets-2002453897512",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": 42.3411481,
-      "longitude": -71.0560512
-    },
-    {
-      "id": "430d508d-cacd-8137-bcb2-df2a661e9b55",
-      "name": "Love and Clay: Couple's Pottery Class - South Boston",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "33 A St",
-      "address": "33 A Street, Boston, MA",
-      "price": "",
-      "description": "Surprise your significant other with an unusual and creative activity for your date! Create a pottery masterpiece together!",
-      "url": "https://www.eventbrite.com/e/love-and-clay-couples-pottery-class-south-boston-tickets-2002450411084",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": 42.3411481,
-      "longitude": -71.0560512
-    },
-    {
-      "id": "430d508d-cacd-81e0-8cd7-edfe721075d3",
-      "name": "Entheogenic Integration & Meditation Group with Chaplain Kathleen",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "393 Massachusetts Ave",
-      "address": "393 Massachusetts Avenue, Arlington, MA",
-      "price": "",
-      "description": "Chaplain Kathleen, of DAWAEntheogenic Integration Practices, leads a weekly group psych*delic Integration and Green Tara meditation practice",
-      "url": "https://www.eventbrite.com/e/entheogenic-integration-meditation-group-with-chaplain-kathleen-tickets-2003011144252",
-      "source": "Eventbrite",
-      "categories": [
-        "South Asian",
-        "Religious",
-        "Career & Tech"
-      ],
-      "latitude": 42.4132992,
-      "longitude": -71.1492841
-    },
-    {
-      "id": "42cd508d-cacd-8162-b495-e2cd121a5526",
-      "name": "Grinch Hand Paint Night at Rising Eagle Publick House",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Rising Eagle Publick House",
-      "address": "505 Main St, Melrose, MA",
-      "price": "",
-      "description": "Paint the Grinch hand holding a red ornament with Dave Daykin. All supplies and guided instruction included.",
-      "url": "https://www.eventbrite.com/e/grinch-hand-paint-night-at-rising-eagle-publick-house-tickets-2005604110885",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts",
-        "Career & Tech"
-      ],
-      "latitude": 42.4552536,
-      "longitude": -71.06498189999999
-    },
-    {
-      "id": "42cd508d-cacd-81b7-900f-ce874a1fbe75",
-      "name": "Lao Holiday Cooking Class with Nibble Program Chef Vekonda Luangaphay",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Nibble Kitchen",
-      "address": "1 Bow Market Way, Somerville, MA",
-      "price": "",
-      "description": "Give the gift of a delicious night out with this hands on cooking class experience and dive headfirst into Lao culture with Chef Vekonda.",
-      "url": "https://www.eventbrite.com/e/lao-holiday-cooking-class-with-nibble-program-chef-vekonda-luangaphay-tickets-2005290600166",
-      "source": "Eventbrite",
       "categories": [
         "South Asian",
         "Food & Markets",
         "Cultural Festival"
       ],
-      "latitude": 42.38110289999999,
-      "longitude": -71.0979205
+      "latitude": null,
+      "longitude": null
     },
     {
-      "id": "422d508d-cacd-815f-8e0a-fb897005da5c",
-      "name": "Makers & Mocktails: Holiday Wine Glass Painting & Charm Bar",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Legal Sea Foods - Somerville",
-      "address": "301 Great River Road, Somerville, MA",
+      "id": "434d508d-cacd-8137-b56d-fac260b462dc",
+      "name": "2026 Black Business Holiday Marketplace",
+      "date": "2026-12-12",
+      "time": "11:00 AM",
+      "location": "One Brattle Square",
+      "address": "",
       "price": "",
-      "description": "Join The Crafty Girls to paint a wine glass with your own holiday design, then create a matching wine charm using beads and festive charms!",
-      "url": "https://www.eventbrite.com/e/makers-mocktails-holiday-wine-glass-painting-charm-bar-tickets-2004768976977",
-      "source": "Eventbrite",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/2026-black-business-holiday-marketplace",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Food & Markets",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-81b8-85fb-d361edef2535",
+      "name": "SMALL \u2b50 MART Holiday Market at Crystal Ballroom",
+      "date": "2026-12-12",
+      "time": "11:00 AM",
+      "location": "Crystal Ballroom at Somerville Theatre",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/small-mart-holiday-market-at-crystal-ballroom--4",
+      "source": "Boston Calendar",
       "categories": [
         "South Asian",
         "Arts & Crafts",
-        "Cultural Festival",
-        "Career & Tech"
-      ],
-      "latitude": 42.3959458,
-      "longitude": -71.0810789
-    },
-    {
-      "id": "41cd508d-cacd-8118-93c5-fe3b99f43949",
-      "name": "Drawing Into the Solstice: Introduction to Drawing w/ Catherine McCarthy",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Piano Craft Gallery",
-      "address": "793 Tremont Street, Boston, MA",
-      "price": "",
-      "description": "One day drawing workshop designed for those looking to learn the basic skills of drawing.",
-      "url": "https://www.eventbrite.com/e/drawing-into-the-solstice-introduction-to-drawing-w-catherine-mccarthy-tickets-2003789549483",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": 42.33871060000001,
-      "longitude": -71.0820568
-    },
-    {
-      "id": "41cd508d-cacd-8156-be1e-ee268793b897",
-      "name": "Skill Clinics 101: Artist Statements",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "94 Green St",
-      "address": "94 Green Street, Boston, MA",
-      "price": "",
-      "description": "Preparing for grad school or fellowships? This workshop will help you polish your artist statement to one that will endure the test of time!",
-      "url": "https://www.eventbrite.com/e/skill-clinics-101-artist-statements-tickets-2003943691526",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": 42.3114559,
-      "longitude": -71.1088762
-    },
-    {
-      "id": "41ad508d-cacd-81b3-ab30-cce0b98aaf33",
-      "name": "Gingerbread House Decorating Party | Sip & Build at The Broadway",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "The Broadway",
-      "address": "726 East Broadway, Boston, MA",
-      "price": "",
-      "description": "OH SNAP!  Grab your friends for gingerbread decorating, cocktails, and a festive night out at The Broadway! \u2728",
-      "url": "https://www.eventbrite.com/e/gingerbread-house-decorating-party-sip-build-at-the-broadway-tickets-2004655623935",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": 42.335758,
-      "longitude": -71.036251
-    },
-    {
-      "id": "41ad508d-cacd-81c2-b4f5-c882cfd5b07f",
-      "name": "Mastering Card and Cabinet Scraper Techniques for Fine Woodworking",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Artisan's Asylum",
-      "address": "96 Holton Street, Boston, MA",
-      "price": "",
-      "description": "Master card scrapers: save hours sanding, fix defects, and quickly prep highly figured woods for finishing. Essential for every woodworker!",
-      "url": "https://www.eventbrite.com/e/mastering-card-and-cabinet-scraper-techniques-for-fine-woodworking-tickets-1985075929542",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts",
-        "Career & Tech"
-      ],
-      "latitude": 42.3598794,
-      "longitude": -71.1379218
-    },
-    {
-      "id": "430d508d-cacd-8180-be5e-c4db160b65fe",
-      "name": "Reconnect Within by Kundalini Energy Activation",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "Belmont",
-      "address": "30 Church str, Belmont, MA",
-      "price": "",
-      "description": "Nervous system rebalancing; life-force energy arising, reconnect within yourself. All levels welcome. Limited spots.",
-      "url": "https://www.eventbrite.com/e/reconnect-within-by-kundalini-energy-activation-tickets-2004888577706",
-      "source": "Eventbrite",
-      "categories": [
-        "Sports & Outdoors"
-      ],
-      "latitude": 42.3870176,
-      "longitude": -71.1903177
-    },
-    {
-      "id": "430d508d-cacd-8122-9d84-ea66054ab3a5",
-      "name": "30-Minute SKY Reset",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "The Foundry, Cambridge",
-      "address": "101 Rogers Street, Cambridge, MA",
-      "price": "",
-      "description": "30-minute session of breathwork and meditation for all experience levels, led by experienced SKY trainers",
-      "url": "https://www.eventbrite.com/e/30-minute-sky-reset-tickets-2005561144371",
-      "source": "Eventbrite",
-      "categories": [
-        "Religious"
-      ],
-      "latitude": 42.3666874,
-      "longitude": -71.08274209999999
-    },
-    {
-      "id": "430d508d-cacd-8150-8e8f-ddca48180096",
-      "name": "LGBTQ+ Meditation in Brighton | Rainbow Sangha (Boston)",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "The Presentation School Foundation Community Center",
-      "address": "640 Washington Street, Boston, MA",
-      "price": "",
-      "description": "Weekly LGBTQ+ meditation in Brighton, MA. A beginner-friendly space to reduce stress, build mindfulness, and connect with queer community in",
-      "url": "https://www.eventbrite.com/e/lgbtq-meditation-in-brighton-rainbow-sangha-boston-tickets-1984699667131",
-      "source": "Eventbrite",
-      "categories": [
-        "Religious",
-        "Career & Tech"
-      ],
-      "latitude": 42.3506983,
-      "longitude": -71.169226
-    },
-    {
-      "id": "430d508d-cacd-811a-bb75-efe594ac10f2",
-      "name": "Greater freedom, flexibility, and peace of mind - Wed. 7pm meditation class",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "Kadampa Meditation Center Boston",
-      "address": "2298 Massachusetts Avenue, Cambridge, MA",
-      "price": "",
-      "description": "A series of meditation classes in December.  Wednesdays at 7pm in Davis Square. Join any week.",
-      "url": "https://www.eventbrite.com/e/greater-freedom-flexibility-and-peace-of-mind-wed-7pm-meditation-class-tickets-2005572983783",
-      "source": "Eventbrite",
-      "categories": [
-        "Religious"
-      ],
-      "latitude": 42.3950516,
-      "longitude": -71.12790150000001
-    },
-    {
-      "id": "430d508d-cacd-8182-a3c2-e8332d631178",
-      "name": "BYOB Candle Au Lait Monday Night Out",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "229 Harvard St",
-      "address": "229 Harvard Street, Brookline, MA",
-      "price": "",
-      "description": "Craft your own drink-inspired candle and enjoy a calm, creative evening in a cozy space.",
-      "url": "https://www.eventbrite.com/e/byob-candle-au-lait-monday-night-out-tickets-1977530128849",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts",
-        "Career & Tech"
-      ],
-      "latitude": 42.3406947,
-      "longitude": -71.1206199
-    },
-    {
-      "id": "430d508d-cacd-81e4-8492-c5236caffee3",
-      "name": "TIG Welding 101: Two Day Edition",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "Artisan's Asylum",
-      "address": "96 Holton Street, Boston, MA",
-      "price": "",
-      "description": "This class is a quick introduction to the TIG welding process for those with little or no TIG experience!",
-      "url": "https://www.eventbrite.com/e/tig-welding-101-two-day-edition-tickets-1997979459347",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": 42.3598794,
-      "longitude": -71.1379218
-    },
-    {
-      "id": "430d508d-cacd-811a-95e3-ffb5e630849e",
-      "name": "Dance Sassy with Chris \u2013 Unleash Your Diva! (M/W, Dance Complex)",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "The Dance Complex",
-      "address": "536 Massachusetts Avenue, Cambridge, MA",
-      "price": "",
-      "description": "Own the floor with Dance Sassy! High-energy moves, fierce vibes, and pure confidence. Channel your inner diva. Dance, slay, repeat!",
-      "url": "https://www.eventbrite.com/e/dance-sassy-with-chris-unleash-your-diva-mw-dance-complex-tickets-1998390880920",
-      "source": "Eventbrite",
-      "categories": [
-        "Music & Dance"
-      ],
-      "latitude": 42.3642172,
-      "longitude": -71.1022944
-    },
-    {
-      "id": "430d508d-cacd-816e-b173-f0c823827bd6",
-      "name": "Bachata Room Wednesdays  Bachata & Salsa Classes + Social Dancing in Boston",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "Bachata Room Boston",
-      "address": "450 Massachusetts Avenue, Cambridge, MA",
-      "price": "",
-      "description": "Beginner-Friendly Bachata Class Followed By Social Dancing",
-      "url": "https://www.eventbrite.com/e/bachata-room-wednesdays-bachata-salsa-classes-social-dancing-in-boston-tickets-1986832935795",
-      "source": "Eventbrite",
-      "categories": [
-        "Music & Dance",
-        "Community"
-      ],
-      "latitude": 42.3634198,
-      "longitude": -71.1012291
-    },
-    {
-      "id": "430d508d-cacd-81ac-94d9-dbae271d04e5",
-      "name": "Free Swing Dance and Lesson",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "Odd Fellows Hall - Friendship Lodge #20 IOOF",
-      "address": "16 Maple Street, Belmont, MA",
-      "price": "",
-      "description": "8PM - Free beginner swing lesson\n9-11PM - Free social swing dancing",
-      "url": "https://www.eventbrite.com/e/free-swing-dance-and-lesson-tickets-1974525806841",
-      "source": "Eventbrite",
-      "categories": [
-        "Music & Dance"
-      ],
-      "latitude": 42.3855695,
-      "longitude": -71.18558809999999
-    },
-    {
-      "id": "430d508d-cacd-815d-b734-e9b4c3d75c93",
-      "name": "North End Hanukkah & Heritage Celebration",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "North End Branch of the Boston Public Library",
-      "address": "25 Parmenter Street, Boston, MA",
-      "price": "",
-      "description": "Join us for Hanukkah-themed storytime and crafts, and learn about the plan to create historic markers celebrating Boston's Jewish history.",
-      "url": "https://www.eventbrite.com/e/north-end-hanukkah-heritage-celebration-tickets-2005670171474",
-      "source": "Eventbrite",
-      "categories": [
-        "Middle Eastern",
+        "Food & Markets",
         "Cultural Festival"
       ],
-      "latitude": 42.364031,
-      "longitude": -71.0550152
+      "latitude": null,
+      "longitude": null
     },
     {
-      "id": "430d508d-cacd-8117-8d68-f1349bc0af86",
-      "name": "Annual Messiah Sing",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "Cathedral Church of St. Paul",
-      "address": "138 Tremont Street, Boston, MA",
+      "id": "434d508d-cacd-81d8-b6a2-c67837eab1d6",
+      "name": "Matt Heaton\u2019s Holiday Hootenanny",
+      "date": "2026-12-12",
+      "time": "11:00 AM",
+      "location": "The Center for Arts in Natick",
+      "address": "",
       "price": "",
-      "description": "Sing Pt. 1 of Handel's Messiah with Cathedral Schola and Louise Mundinger at the Cathedral Church of St. Paul",
-      "url": "https://www.eventbrite.com/e/annual-messiah-sing-tickets-2004167527024",
-      "source": "Eventbrite",
-      "categories": [
-        "Middle Eastern"
-      ],
-      "latitude": 42.3558183,
-      "longitude": -71.06238380000002
-    },
-    {
-      "id": "430d508d-cacd-816f-88ae-ecac38a2e3d2",
-      "name": "South Shore Sights and Lights \u2014 Holiday Trolley Tour (21+, BYOB)",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "Wollaston Station Parking Lot",
-      "address": "90 Woodbine Street, Quincy, MA",
-      "price": "",
-      "description": "The South Shore's only BYOB holiday trolley party. 21+, 4 hrs, Wollaston Station, Quincy \u2014 nightly Nov 27\u2013Jan 2.",
-      "url": "https://www.eventbrite.com/e/south-shore-sights-and-lights-holiday-trolley-tour-21-byob-tickets-1999709699542",
-      "source": "Eventbrite",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/matt-heaton-s-holiday-hootenanny",
+      "source": "Boston Calendar",
       "categories": [
         "South Asian",
         "Cultural Festival"
       ],
-      "latitude": 42.2669991,
-      "longitude": -71.01975999999999
+      "latitude": null,
+      "longitude": null
     },
     {
-      "id": "42cd508d-cacd-8133-8f1c-e4cd52128765",
-      "name": "Stories That Stick: The Art of Storytelling",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "91 Winthrop St",
-      "address": "91 Winthrop Street, Cambridge, MA",
+      "id": "434d508d-cacd-81c7-8351-e52ff6edd6d2",
+      "name": "Downtown Boston Holiday Market",
+      "date": "2026-12-12",
+      "time": "11:00 AM",
+      "location": "Summer Street Plaza",
+      "address": "",
       "price": "",
       "description": "",
-      "url": "https://www.eventbrite.com/e/stories-that-stick-the-art-of-storytelling-tickets-2005066453738",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": 42.3724522,
-      "longitude": -71.1208761
-    },
-    {
-      "id": "42cd508d-cacd-8166-a4a7-f1e1d17d9491",
-      "name": "World Dance Rhythms with Andromeda",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "Hannah's Dance Community",
-      "address": "230 Adams Street, Newton, MA",
-      "price": "",
-      "description": "Uplifting Dance Classes with Dance Artist Andromeda! Waiver required.",
-      "url": "https://www.eventbrite.com/e/world-dance-rhythms-with-andromeda-tickets-2004603313473",
-      "source": "Eventbrite",
-      "categories": [
-        "Music & Dance"
-      ],
-      "latitude": 42.3576228,
-      "longitude": -71.19894510000002
-    },
-    {
-      "id": "422d508d-cacd-814f-ab16-eaee9324a12c",
-      "name": "December Latin Dance Night at Lou's | Lessons & Social Dancing",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "Lou's",
-      "address": "13 Brattle Street, Cambridge, MA",
-      "price": "",
-      "description": "Featuring Live Music, Lessons, DJ & more!",
-      "url": "https://www.eventbrite.com/e/december-latin-dance-night-at-lous-lessons-social-dancing-tickets-2005035089928",
-      "source": "Eventbrite",
-      "categories": [
-        "Music & Dance",
-        "Community"
-      ],
-      "latitude": 42.3735322,
-      "longitude": -71.1202322
-    },
-    {
-      "id": "422d508d-cacd-81ac-9677-cb6afa2798fa",
-      "name": "MBWA Holiday Paint Party",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "Modern Party Art",
-      "address": "1524 Dorchester Avenue, Boston, MA",
-      "price": "",
-      "description": "Celebrate the holiday season with MBWA at our Holiday Paint Party. Join us for an evening of creativity, connection, and festive fun!",
-      "url": "https://www.eventbrite.com/e/mbwa-holiday-paint-party-tickets-2004972030315",
-      "source": "Eventbrite",
+      "url": "https://www.thebostoncalendar.com/events/downtown-boston-holiday-market--12",
+      "source": "Boston Calendar",
       "categories": [
         "South Asian",
-        "Arts & Crafts",
-        "Cultural Festival",
-        "Career & Tech"
+        "Food & Markets",
+        "Cultural Festival"
       ],
-      "latitude": 42.2985791,
-      "longitude": -71.0604048
+      "latitude": null,
+      "longitude": null
     },
     {
-      "id": "41cd508d-cacd-8193-a808-de14cad465b0",
-      "name": "Red Christmas Truck (Sketched) at Premiere on Broadway (Somerville)",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "Premiere on Broadway",
-      "address": "517 Broadway, Somerville, MA",
-      "price": "",
-      "description": "Paint a classic red pickup and Christmas tree with Dave at Premiere on Broadway. Truck will be sketched! All painting supplies included.",
-      "url": "https://www.eventbrite.com/e/red-christmas-truck-sketched-at-premiere-on-broadway-somerville-tickets-2003857459604",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts",
-        "Career & Tech"
-      ],
-      "latitude": 42.3977509,
-      "longitude": -71.1051638
-    },
-    {
-      "id": "41ad508d-cacd-8114-9ba0-e075cb0852fe",
-      "name": "Bake French Macarons With Chef Rita at a Craft Distillery Near Boston - Cooking Class in Boston | Classpop!\u2122",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "Short Path Distillery",
-      "address": "71 Kelvin St, Everett, MA",
+      "id": "434d508d-cacd-81cb-9926-f42d0e988b41",
+      "name": "Boston Holiday Pop Up Market at The Anchor",
+      "date": "2026-12-12",
+      "time": "11:00 AM",
+      "location": "The Anchor Boston",
+      "address": "",
       "price": "",
       "description": "",
-      "url": "https://www.eventbrite.com/e/bake-french-macarons-with-chef-rita-at-a-craft-distillery-near-boston-cooking-class-in-boston-tickets-2003905035906",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts",
-        "Food & Markets"
-      ],
-      "latitude": 42.4052751,
-      "longitude": -71.0665372
-    },
-    {
-      "id": "41ad508d-cacd-818e-91df-cb6f43108f19",
-      "name": "The Global Jazz Quartet",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "The Mad Monkfish",
-      "address": "524 Massachusetts Avenue, Cambridge, MA",
-      "price": "",
-      "description": "An all-star quartet of Berklee Global Jazz Institute graduates blends jazz standards and original compositions with cultural influences.",
-      "url": "https://www.eventbrite.com/e/the-global-jazz-quartet-tickets-2004670343963",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts",
-        "Food & Markets"
-      ],
-      "latitude": 42.3641279,
-      "longitude": -71.1021334
-    },
-    {
-      "id": "41ad508d-cacd-8199-b777-d724698a2c5b",
-      "name": "A Community in Song: NEMPAC Holiday Concert",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "Sacred Heart Catholic Church",
-      "address": "12 North Square, Boston, MA",
-      "price": "",
-      "description": "We welcome back the NEMPAC Holiday Concert on Wednesday, December 9th at Sacred Heart Church in the North End!",
-      "url": "https://www.eventbrite.com/e/a-community-in-song-nempac-holiday-concert-tickets-2004135155199",
-      "source": "Eventbrite",
+      "url": "https://www.thebostoncalendar.com/events/boston-holiday-pop-up-market-at-the-anchor",
+      "source": "Boston Calendar",
       "categories": [
         "South Asian",
-        "Music & Dance",
-        "Cultural Festival",
-        "Community"
+        "Food & Markets",
+        "Cultural Festival"
       ],
-      "latitude": 42.3638302,
-      "longitude": -71.05316979999999
+      "latitude": null,
+      "longitude": null
     },
     {
-      "id": "41ad508d-cacd-814a-b068-dd1211bd7af1",
-      "name": "*Free* Sewcial Club!",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "Artisan's Asylum",
-      "address": "96 Holton Street, Boston, MA",
+      "id": "434d508d-cacd-81b1-8dc4-ecbd44eb08aa",
+      "name": "Holiday Stroll in Sudbury Town Center",
+      "date": "2026-12-12",
+      "time": "11:00 AM",
+      "location": "Sudbury History Center and Museum",
+      "address": "",
       "price": "",
-      "description": "Join us for an evening of socialization and skill share at our monthly open-to-the-public Sewcial Club Night!",
-      "url": "https://www.eventbrite.com/e/free-sewcial-club-tickets-1985867118008",
-      "source": "Eventbrite",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/holiday-stroll-in-sudbury-town-center",
+      "source": "Boston Calendar",
       "categories": [
-        "Career & Tech"
+        "South Asian",
+        "Cultural Festival"
       ],
-      "latitude": 42.3598794,
-      "longitude": -71.1379218
+      "latitude": null,
+      "longitude": null
     },
     {
-      "id": "41ad508d-cacd-81e2-91c4-e56d7459a96e",
-      "name": "Ceramic Mug Making Pottery Workshop",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "Lansdowne Pub",
-      "address": "9 Lansdowne Street, Boston, MA",
+      "id": "434d508d-cacd-810d-b07c-d41b1a14db63",
+      "name": "Ansonia Wines: March\u00e9 de No\u00ebl \u2014 French Holiday Wine Tasting",
+      "date": "2026-12-12",
+      "time": "11:00 AM",
+      "location": "Ansonia Wines",
+      "address": "",
       "price": "",
-      "description": "Sip, sculpt + unwind! Learn hand-building techniques and shape your own one-of-a-kind clay cup, perfect for coffee or tea!",
-      "url": "https://www.eventbrite.com/e/ceramic-mug-making-pottery-workshop-tickets-1998135815011",
-      "source": "Eventbrite",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/ansonia-wines-marche-de-noel-french-holiday-wine-tasting",
+      "source": "Boston Calendar",
       "categories": [
-        "Arts & Crafts"
+        "South Asian",
+        "Food & Markets",
+        "Cultural Festival"
       ],
-      "latitude": 42.3473061,
-      "longitude": -71.0951176
+      "latitude": null,
+      "longitude": null
     },
     {
-      "id": "41ad508d-cacd-814d-b3c9-c954924603b2",
-      "name": "Jewish Downtown, Boston  Movie Series: Chanukah Edition!- The Hebrew Hammer",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "The Boston Synagogue",
-      "address": "55 Martha Road, Boston, MA",
+      "id": "434d508d-cacd-811c-aa11-c1eab5cfdeaa",
+      "name": "Holiday Movie Day: Polar Express",
+      "date": "2026-12-12",
+      "time": "11:00 AM",
+      "location": "CambridgeSide",
+      "address": "",
       "price": "",
-      "description": "Jewish downtown movie culture  through Film \u2014 where stories come alive on screen and in community.",
-      "url": "https://www.eventbrite.com/e/jewish-downtown-boston-movie-series-chanukah-edition-the-hebrew-hammer-tickets-2004663785346",
-      "source": "Eventbrite",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/holiday-movie-day-polar-express",
+      "source": "Boston Calendar",
       "categories": [
         "South Asian",
         "Theater & Film",
         "Cultural Festival"
       ],
-      "latitude": 42.3657844,
-      "longitude": -71.06589079999999
+      "latitude": null,
+      "longitude": null
     },
     {
-      "id": "41ad508d-cacd-8198-bfd4-db5bc932dc73",
-      "name": "Casse-Noisette: A Holiday Tale in Music",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "French Library / Alliance Fran\u00e7aise of Boston & Cambridge",
-      "address": "53 Marlborough Street, Boston, MA",
+      "id": "434d508d-cacd-81f5-aae8-d507508688c7",
+      "name": "Minni Kid Workshop - Mosaic Frames",
+      "date": "2026-12-12",
+      "time": "10:30 AM",
+      "location": "Minni Beacon Hill",
+      "address": "",
       "price": "",
-      "description": "The Arpeggione Ensemble presents a magical mini Nutcracker: Tchaikovsky's music paired with French narration and illustrations from Dumas's",
-      "url": "https://www.eventbrite.com/e/casse-noisette-a-holiday-tale-in-music-tickets-2003064734542",
-      "source": "Eventbrite",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/minni-kid-workshop-mosaic-frames--2",
+      "source": "Boston Calendar",
       "categories": [
-        "South Asian",
-        "Middle Eastern",
-        "Music & Dance",
+        "Arts & Crafts",
+        "Career & Tech"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-81c9-849c-dc557008f65d",
+      "name": "Cultural Survival Bazaar",
+      "date": "2026-12-12",
+      "time": "10:00 AM",
+      "location": "Boston Center for the Arts - Cyclorama",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/cultural-survival-bazaar--15",
+      "source": "Boston Calendar",
+      "categories": [
+        "Food & Markets",
         "Cultural Festival"
       ],
-      "latitude": 42.3542157,
-      "longitude": -71.0748136
+      "latitude": null,
+      "longitude": null
     },
     {
-      "id": "41ad508d-cacd-8129-bc0d-edcf0ba4ad96",
-      "name": "The South End Holiday Stroll",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "South End, Boston",
-      "address": "South End, Boston, MA",
+      "id": "434d508d-cacd-8115-b78a-fa8b06d7cd53",
+      "name": "Letting Go of Perfect: A meditation workshop with Gen Khedrub",
+      "date": "2026-12-12",
+      "time": "10:00 AM",
+      "location": "Kadampa Meditation Center Boston",
+      "address": "",
       "price": "",
-      "description": "Discover unique local gifts, enjoy seasonal bites and pop-ups, and support the independent businesses that make the South End so special!",
-      "url": "https://www.eventbrite.com/e/the-south-end-holiday-stroll-tickets-2004764300991",
-      "source": "Eventbrite",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/letting-go-of-perfect-a-meditation-workshop-with-gen-khedrub",
+      "source": "Boston Calendar",
+      "categories": [
+        "Arts & Crafts",
+        "Religious"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-81b7-b748-c4da86739548",
+      "name": "HOLIDAY ART SHOWCASE",
+      "date": "2026-12-12",
+      "time": "10:00 AM",
+      "location": "The Hidden Art Gallery",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/holiday-art-blowout",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Arts & Crafts",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-81b3-b7bd-c5faa584b621",
+      "name": "HOLIDAY ART SHOWCASE",
+      "date": "2026-12-12",
+      "time": "10:00 AM",
+      "location": "The Hidden Art Gallery",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/holiday-art-blowout--4",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Arts & Crafts",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8179-a019-c7975b338772",
+      "name": "Dickens Holiday Marketplace and Craft Fair - Saturday, December 12, 2026",
+      "date": "2026-12-12",
+      "time": "10:00 AM",
+      "location": "Reading Memorial High School",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/dickens-holiday-marketplace-and-craft-fair-saturday-december-12-2026",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Arts & Crafts",
+        "Food & Markets",
+        "Cultural Festival",
+        "Career & Tech"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-817f-a366-fbe2bb6d127b",
+      "name": "Holiday Pop-Up Sale",
+      "date": "2026-12-12",
+      "time": "10:00 AM",
+      "location": "First Parish in Wayland",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/holiday-pop-up-sale",
+      "source": "Boston Calendar",
       "categories": [
         "South Asian",
         "Cultural Festival"
       ],
-      "latitude": 42.3377967,
-      "longitude": -71.0705763
+      "latitude": null,
+      "longitude": null
     },
     {
-      "id": "41ad508d-cacd-815b-b950-fae50dc8a3eb",
-      "name": "#ShopAAPI Holiday Night Market",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "10 St James Ave",
-      "address": "10 Saint James Avenue, Boston, MA",
+      "id": "434d508d-cacd-81cb-aa8d-fcf685c5c149",
+      "name": "Enameling: Beginning Holiday Ornaments",
+      "date": "2026-12-12",
+      "time": "10:00 AM",
+      "location": "Ore Metals Studio",
+      "address": "",
       "price": "",
-      "description": "Celebrate the season, support local, and experience the flavors, stories, and creativity of the AAPI small business community!",
-      "url": "https://www.eventbrite.com/e/shopaapi-holiday-night-market-tickets-2004032423927",
-      "source": "Eventbrite",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/enameling-beginning-holiday-ornaments",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8161-bea0-ec9c8d5414b7",
+      "name": "Holiday Craft Fair with Santa",
+      "date": "2026-12-12",
+      "time": "9:30 AM",
+      "location": "First Parish Unitarian Church of Milton",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/holiday-craft-fair-with-santa",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Arts & Crafts",
+        "Cultural Festival",
+        "Career & Tech"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-81a8-b2fd-c974900d26cd",
+      "name": "Sherborn Holiday Market",
+      "date": "2026-12-12",
+      "time": "9:00 AM",
+      "location": "Sherborn 1858 Town House",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/sherborn-holiday-market--2",
+      "source": "Boston Calendar",
       "categories": [
         "South Asian",
         "Food & Markets",
         "Cultural Festival"
       ],
-      "latitude": 42.3506782,
-      "longitude": -71.07127369999999
+      "latitude": null,
+      "longitude": null
     },
     {
-      "id": "430d508d-cacd-8152-8c84-f8494a33d89e",
-      "name": "Thursday Gentle Yoga for All in person, with Rev Shelley Dungan",
-      "date": "2026-12-10",
-      "time": "",
-      "location": "933 Anthony Rd",
-      "address": "933 Anthony Road, Portsmouth, RI",
-      "price": "",
-      "description": "stretch, breathe, relax, restore with Gentle Yoga",
-      "url": "https://www.eventbrite.com/e/thursday-gentle-yoga-for-all-in-person-with-rev-shelley-dungan-tickets-1997623608989",
-      "source": "Eventbrite",
-      "categories": [
-        "Sports & Outdoors"
-      ],
-      "latitude": 41.6438687,
-      "longitude": -71.22262309999999
-    },
-    {
-      "id": "430d508d-cacd-8182-9f34-ff6f97af365d",
-      "name": "The Fundamentals of Musicality in Argentine Tango - Pre-Interm Class",
-      "date": "2026-12-10",
-      "time": "",
-      "location": "Ultimate Tango New Location",
-      "address": "349 Washington St, Malden, MA",
-      "price": "",
-      "description": "This immersive pre-intermediate Argentine Tango course is your gateway to understanding Tango musicality in a whole new way.",
-      "url": "https://www.eventbrite.com/e/the-fundamentals-of-musicality-in-argentine-tango-pre-interm-class-tickets-2003445309853",
-      "source": "Eventbrite",
-      "categories": [
-        "Music & Dance"
-      ],
-      "latitude": 42.439466,
-      "longitude": -71.071432
-    },
-    {
-      "id": "430d508d-cacd-8112-adf8-fea30273c53d",
-      "name": "Blues Dance Lesson and Social - Blues Union",
-      "date": "2026-12-10",
-      "time": "",
-      "location": "Dance Union Studio",
-      "address": "16 Bow Street, Somerville, MA",
-      "price": "",
-      "description": "Blues Union is a friendly weekly social partner dance in Union Square, held on Thursdays at 16 Bow St, Somerville, MA  in Dance Union Studio",
-      "url": "https://www.eventbrite.com/e/blues-dance-lesson-and-social-blues-union-tickets-1974526982357",
-      "source": "Eventbrite",
-      "categories": [
-        "Music & Dance",
-        "Community"
-      ],
-      "latitude": 42.3807113,
-      "longitude": -71.09720879999999
-    },
-    {
-      "id": "430d508d-cacd-81c1-bf1d-f95e3047bd67",
-      "name": "Introduction to Pottery for All Ages - Back Bay - Pottery Class in Boston | Classpop!\u2122",
-      "date": "2026-12-10",
-      "time": "",
-      "location": "Pottery Studio 1 Boston",
-      "address": "279 Newbury St, Boston, MA",
+      "id": "434d508d-cacd-812d-9f07-c89d39e723d1",
+      "name": "Franklin Sports to Host Annual Holiday Warehouse Sale",
+      "date": "2026-12-12",
+      "time": "9:00 AM",
+      "location": "Franklin Sports (Corporate Headquarters)",
+      "address": "",
       "price": "",
       "description": "",
-      "url": "https://www.eventbrite.com/e/introduction-to-pottery-for-all-ages-back-bay-pottery-class-in-boston-classpoptm-tickets-2004214057197",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": 42.3493929,
-      "longitude": -71.0839819
-    },
-    {
-      "id": "430d508d-cacd-81ec-ab4c-cea360d1949e",
-      "name": "Holiday Watercolor Greeting Card (Cambridge)",
-      "date": "2026-12-10",
-      "time": "",
-      "location": "Craft Loft (Cambridge Store)",
-      "address": "100 Cambridgeside Place, Cambridge, MA",
-      "price": "",
-      "description": "Get ready to unleash your inner artist and create beautiful holiday watercolor cards at this beginner-friendly workshop!",
-      "url": "https://www.eventbrite.com/e/holiday-watercolor-greeting-card-cambridge-tickets-2003670316855",
-      "source": "Eventbrite",
+      "url": "https://www.thebostoncalendar.com/events/franklin-sports-to-host-annual-holiday-warehouse-sale--16",
+      "source": "Boston Calendar",
       "categories": [
         "South Asian",
+        "Sports & Outdoors",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8178-a753-c8480bf7e942",
+      "name": "Realistic Painting in Watercolor Class at Marblehead Arts Association",
+      "date": "2026-12-12",
+      "time": "9:00 AM",
+      "location": "Marblehead Arts Association",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/realistic-painting-in-watercolor-class-at-marblehead-arts-association--6",
+      "source": "Boston Calendar",
+      "categories": [
         "Arts & Crafts",
+        "Career & Tech"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8190-acad-ffc18bb9bc8d",
+      "name": "Boston Public Market Holiday Shopping Market - Sip & Shop",
+      "date": "2026-12-12",
+      "time": "8:00 AM",
+      "location": "Boston Public Market",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/boston-public-market-holiday-shopping-market-sip-shop--4",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
+        "Food & Markets",
+        "Cultural Festival"
+      ],
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "id": "434d508d-cacd-8102-b745-caef300394ea",
+      "name": "$10 Commuter Rail Weekends and Holidays",
+      "date": "2026-12-12",
+      "time": "5:00 AM",
+      "location": "Boston",
+      "address": "",
+      "price": "",
+      "description": "",
+      "url": "https://www.thebostoncalendar.com/events/10-commuter-rail-weekends-and-holidays--102",
+      "source": "Boston Calendar",
+      "categories": [
+        "South Asian",
         "Cultural Festival",
         "Career & Tech"
       ],
-      "latitude": 42.3674404,
-      "longitude": -71.0765653
-    },
-    {
-      "id": "430d508d-cacd-81d1-ad87-cdb89d57abdf",
-      "name": "Pottery-Making and Painting for Beginners - South Boston - Pottery Class in Boston | Classpop!\u2122",
-      "date": "2026-12-10",
-      "time": "",
-      "location": "Location provided after booking",
-      "address": "Boston, MA",
-      "price": "",
-      "description": "",
-      "url": "https://www.eventbrite.com/e/pottery-making-and-painting-for-beginners-south-boston-pottery-class-in-boston-classpoptm-tickets-2002211678027",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts",
-        "Career & Tech"
-      ],
-      "latitude": 42.3555076,
-      "longitude": -71.0565364
-    },
-    {
-      "id": "430d508d-cacd-81b2-876a-dd00c751bb46",
-      "name": "BYOB Texture Painting Thursday Night Out",
-      "date": "2026-12-10",
-      "time": "",
-      "location": "229 Harvard St",
-      "address": "229 Harvard Street, Brookline, MA",
-      "price": "",
-      "description": "Create a textured painting on a 30x40 sized canvas with a mixture of paint and sand.",
-      "url": "https://www.eventbrite.com/e/byob-texture-painting-thursday-night-out-tickets-1994624876700",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts",
-        "Career & Tech"
-      ],
-      "latitude": 42.3406947,
-      "longitude": -71.1206199
-    },
-    {
-      "id": "430d508d-cacd-81e7-b284-dbd8611a94c9",
-      "name": "Mega Gitazo - Salsa & Gaitas",
-      "date": "2026-12-10",
-      "time": "",
-      "location": "Peka Restaurant",
-      "address": "304 Washington Street, Boston, MA",
-      "price": "",
-      "description": "Disfruta en persona de salsa, gaitas y tradici\u00f3n venezolana con amigos y familia en una noche llena de energ\u00eda.",
-      "url": "https://www.eventbrite.com/e/mega-gitazo-salsa-gaitas-tickets-2005060338447",
-      "source": "Eventbrite",
-      "categories": [
-        "Middle Eastern",
-        "Career & Tech"
-      ],
-      "latitude": 42.3488543,
-      "longitude": -71.1513375
-    },
-    {
-      "id": "430d508d-cacd-8137-bebf-dd27570964ab",
-      "name": "Bilingual Rhythm Time",
-      "date": "2026-12-10",
-      "time": "",
-      "location": "75 Pleasant St suite 403",
-      "address": "75 Pleasant Street, Malden, MA",
-      "price": "",
-      "description": "Songs, stories, and play that gently introduce Chinese language & culture\u2014fun, simple, and engaging!",
-      "url": "https://www.eventbrite.com/e/bilingual-rhythm-time-tickets-2000636627007",
-      "source": "Eventbrite",
-      "categories": [
-        "South Asian"
-      ],
-      "latitude": 42.4273675,
-      "longitude": -71.0690513
-    },
-    {
-      "id": "42cd508d-cacd-8149-954a-f50324df24ec",
-      "name": "The Art of the Wreath",
-      "date": "2026-12-10",
-      "time": "",
-      "location": "Harvard Coop",
-      "address": "1400 Massachusetts Avenue, Cambridge, MA",
-      "price": "",
-      "description": "The COOP is bringing a little holiday magic your way with a festive evening of wreath-making, bubbly, and merriment!",
-      "url": "https://www.eventbrite.com/e/the-art-of-the-wreath-tickets-2005283226110",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": 42.3735891,
-      "longitude": -71.1201045
-    },
-    {
-      "id": "42cd508d-cacd-81e7-b3ee-cfc2fafe4b85",
-      "name": "Saborcito @ El Barco - Salsa/Bachata Night",
-      "date": "2026-12-10",
-      "time": "",
-      "location": "El Barco | Tacos x Tequilas",
-      "address": "50 Dalton Street, Boston, MA",
-      "price": "",
-      "description": "Get ready to spice up your dance moves with Salsa y Control at our Sabor Latino Pop Up Salsa Night! BeginnerLesson & SocialDancing included",
-      "url": "https://www.eventbrite.com/e/saborcito-el-barco-salsabachata-night-tickets-2003987099360",
-      "source": "Eventbrite",
-      "categories": [
-        "Middle Eastern",
-        "Cultural Festival"
-      ],
-      "latitude": 42.3471055,
-      "longitude": -71.08552209999999
-    },
-    {
-      "id": "42cd508d-cacd-8158-9f51-eef9a89d46f1",
-      "name": "DESERT SNOW Vol. 2: Jazz on the Edge Festival Ensemble",
-      "date": "2026-12-10",
-      "time": "",
-      "location": "Congregation Kehillath Israel",
-      "address": "384 Harvard Street, Brookline, MA",
-      "price": "",
-      "description": "2nd annual concert pairing Israeli and American jazz musicians who also perform at the Jazz on the Edge Fest in Mitzpe Ramon.",
-      "url": "https://www.eventbrite.com/e/desert-snow-vol-2-jazz-on-the-edge-festival-ensemble-tickets-2004376221234",
-      "source": "Eventbrite",
-      "categories": [
-        "Cultural Festival"
-      ],
-      "latitude": 42.3445771,
-      "longitude": -71.12592939999999
-    },
-    {
-      "id": "422d508d-cacd-81e1-b90b-c66355f297e0",
-      "name": "Holiday Edition Pottery Workshop",
-      "date": "2026-12-10",
-      "time": "",
-      "location": "Bully Boy Distillers",
-      "address": "44 Cedric Street, Boston, MA",
-      "price": "",
-      "description": "Kick off holiday season with us at this inclusive, beginner-friendly pottery workshop!",
-      "url": "https://www.eventbrite.com/e/holiday-edition-pottery-workshop-tickets-2005206943948",
-      "source": "Eventbrite",
-      "categories": [
-        "South Asian",
-        "Arts & Crafts",
-        "Cultural Festival"
-      ],
-      "latitude": 42.3253879,
-      "longitude": -71.0707195
-    },
-    {
-      "id": "422d508d-cacd-816f-be0d-d83583cdcd18",
-      "name": "Kremas Making Class with Mommy Voltaire | A Haitian Holiday Experience",
-      "date": "2026-12-10",
-      "time": "",
-      "location": "Sorrel & Lime",
-      "address": "986 Blue Hill Avenue, Boston, MA",
-      "price": "",
-      "description": "Learn to make Haitian kremas with Mommy Voltaire! A festive, hands-on class celebrating culture, connection, and holiday tradition.",
-      "url": "https://www.eventbrite.com/e/kremas-making-class-with-mommy-voltaire-a-haitian-holiday-experience-tickets-2004965782628",
-      "source": "Eventbrite",
-      "categories": [
-        "South Asian",
-        "Middle Eastern",
-        "Cultural Festival",
-        "Career & Tech"
-      ],
-      "latitude": 42.2899888,
-      "longitude": -71.0891877
-    },
-    {
-      "id": "422d508d-cacd-81f5-935d-cbcb7ef7baee",
-      "name": "Eataly Boston\u2019s 10th Anniversary Holiday Party",
-      "date": "2026-12-10",
-      "time": "",
-      "location": "Eataly Boston",
-      "address": "800 Boylston Street, Boston, MA",
-      "price": "",
-      "description": "Ten years of Eataly Boston, a season of celebration!",
-      "url": "https://www.eventbrite.com/e/eataly-bostons-10th-anniversary-holiday-party-tickets-2004018248528",
-      "source": "Eventbrite",
-      "categories": [
-        "South Asian",
-        "Arts & Crafts",
-        "Cultural Festival"
-      ],
-      "latitude": 42.34764320000001,
-      "longitude": -71.0825231
-    },
-    {
-      "id": "41cd508d-cacd-8195-9ed2-e93179aaba39",
-      "name": "Boston Robot Hackers Monthly Meeting",
-      "date": "2026-12-10",
-      "time": "",
-      "location": "Artisan's Asylum",
-      "address": "96 Holton Street, Boston, MA",
-      "price": "",
-      "description": "Into Robots? Want to connect with like-minded folks? This is the Boston Robot Hackers Group\u2019s monthly meeting.",
-      "url": "https://www.eventbrite.com/e/boston-robot-hackers-monthly-meeting-tickets-2001612838883",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": 42.3598794,
-      "longitude": -71.1379218
-    },
-    {
-      "id": "41cd508d-cacd-817b-a7bf-dbf541f06a5f",
-      "name": "Crafts & Chats: Beaded Christmas Trees",
-      "date": "2026-12-10",
-      "time": "",
-      "location": "Howard Thurman Center for Common Ground",
-      "address": "808 Commonwealth Avenue, Brookline, MA",
-      "price": "",
-      "description": "Make DIY crafts with other creative people in the community!",
-      "url": "https://www.eventbrite.com/e/crafts-chats-beaded-christmas-trees-tickets-1998697591299",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": 42.3500037,
-      "longitude": -71.1116874
-    },
-    {
-      "id": "41cd508d-cacd-813f-8e02-e32d68a41a6f",
-      "name": "Midnight Breakfast",
-      "date": "2026-12-10",
-      "time": "",
-      "location": "100 Bay State Rd",
-      "address": "100 Bay State Road, Boston, MA",
-      "price": "",
-      "description": "Celebrate the end classes at Midnight Breakfast. Enjoy FREE breakfast, activities, and the first 500 attendees get a stuff-a-plushie.",
-      "url": "https://www.eventbrite.com/e/midnight-breakfast-tickets-2004496383643",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": 42.3497922,
-      "longitude": -71.09801329999999
-    },
-    {
-      "id": "41ad508d-cacd-8135-a28b-dad366555f0a",
-      "name": "Art Prompt Nights: Draw, Create & Connect at theARTBOX",
-      "date": "2026-12-10",
-      "time": "",
-      "location": "716 Hancock St suite c",
-      "address": "716 Hancock Street, Quincy, MA",
-      "price": "",
-      "description": "Bring your sketchbook or iPad and join a fun night of drawing prompts, creativity, and community. 2nd Thursday every month!",
-      "url": "https://www.eventbrite.com/e/art-prompt-nights-draw-create-connect-at-theartbox-tickets-1999948083555",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": 42.2668887,
-      "longitude": -71.01454919999999
-    },
-    {
-      "id": "41ad508d-cacd-813b-beab-e044b0281b46",
-      "name": "Intro to Zine Workshop",
-      "date": "2026-12-10",
-      "time": "",
-      "location": "119 Braintree St unit 215",
-      "address": "119 Braintree Street, Boston, MA",
-      "price": "",
-      "description": "MWAH's Intro to Zine workshop. Learn zine basics including storytelling, illustration, and binding.",
-      "url": "https://www.eventbrite.com/e/intro-to-zine-workshop-tickets-2001078282009",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts"
-      ],
-      "latitude": 42.3568351,
-      "longitude": -71.1377026
-    },
-    {
-      "id": "41ad508d-cacd-817b-8b1f-d3c6154424aa",
-      "name": "Holiday Maza Night",
-      "date": "2026-12-10",
-      "time": "",
-      "location": "Food Barn",
-      "address": "244 Amesbury Road, Kensington, NH",
-      "price": "",
-      "description": "Join Karimah for a delicious night of authentic Lebanese maza dishes to share with friends and family and get in the Spirit of the Season!",
-      "url": "https://www.eventbrite.com/e/holiday-maza-night-tickets-2004677329858",
-      "source": "Eventbrite",
-      "categories": [
-        "South Asian",
-        "Cultural Festival"
-      ],
-      "latitude": 42.9082193,
-      "longitude": -70.9260582
-    },
-    {
-      "id": "41ad508d-cacd-81e3-a5df-f4066652b0cd",
-      "name": "DESERT SNOW Vol II: Jazz on the Edge Festival Ensemble",
-      "date": "2026-12-10",
-      "time": "",
-      "location": "Congregation Kehillath Israel",
-      "address": "384 Harvard Street, Brookline, MA",
-      "price": "",
-      "description": "Concert featuring inaugural pairing of Israeli and American jazz musicians who will later perform at Jazz on the Edge Fest in Mitzpe Ramon.",
-      "url": "https://www.eventbrite.com/e/desert-snow-vol-ii-jazz-on-the-edge-festival-ensemble-tickets-2004376221234",
-      "source": "Eventbrite",
-      "categories": [
-        "Cultural Festival"
-      ],
-      "latitude": 42.3445771,
-      "longitude": -71.12592939999999
-    },
-    {
-      "id": "430d508d-cacd-81ae-9331-cfff5ec8a7c2",
-      "name": "Freedom Within Meditation & Watercolor",
-      "date": "2026-12-11",
-      "time": "",
-      "location": "The Hidden Art Gallery",
-      "address": "25 Myrtle Street, Boston, MA",
-      "price": "",
-      "description": "Reflective Process: A private, guided wellness experience to help you slow down, reconnect inwardly and create emotional balance.",
-      "url": "https://www.eventbrite.com/e/freedom-within-meditation-watercolor-tickets-1492326953089",
-      "source": "Eventbrite",
-      "categories": [
-        "Religious"
-      ],
-      "latitude": 42.3594371,
-      "longitude": -71.0654582
-    },
-    {
-      "id": "430d508d-cacd-8124-afe4-c8b347413b78",
-      "name": "Fitcho Dance Foundation Workshop",
-      "date": "2026-12-11",
-      "time": "",
-      "location": "620 Massachusetts Ave suite 2",
-      "address": "620 Massachusetts Avenue, Cambridge, MA",
-      "price": "",
-      "description": "GroovaClass is hosting a Dance Foundation Workshop in Central Square. Free signup and receive $20 credit to the platform during theworkshop.",
-      "url": "https://www.eventbrite.com/e/fitcho-dance-foundation-workshop-tickets-2005321163582",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts",
-        "Music & Dance"
-      ],
-      "latitude": 42.3649942,
-      "longitude": -71.1034845
-    },
-    {
-      "id": "430d508d-cacd-81cd-8f20-fadd22f061d2",
-      "name": "Caribbean Jazz Lounge Boston",
-      "date": "2026-12-11",
-      "time": "",
-      "location": "The MIX",
-      "address": "555 Talbot Avenue, Boston, MA",
-      "price": "",
-      "description": "Your favorite Caribbean + Afro songs, transformed live. Each and every Friday.",
-      "url": "https://www.eventbrite.com/e/caribbean-jazz-lounge-boston-tickets-2003636700307",
-      "source": "Eventbrite",
-      "categories": [
-        "Middle Eastern",
-        "Cultural Festival"
-      ],
-      "latitude": 42.28607359999999,
-      "longitude": -71.0647498
-    },
-    {
-      "id": "430d508d-cacd-8109-8b8a-e361a421d3c2",
-      "name": "Friday Night LIME",
-      "date": "2026-12-11",
-      "time": "",
-      "location": "Unity Sports & Cultural Club",
-      "address": "10 Dunbar Avenue, Boston, MA",
-      "price": "",
-      "description": "Join us weekly for the ultimate Friday Night Lime at Unity Sports Club! Pure vibes withthe best in Soca & Dancehall.  #WeeklyLime",
-      "url": "https://www.eventbrite.com/e/friday-night-lime-tickets-1137365112669",
-      "source": "Eventbrite",
-      "categories": [
-        "South Asian",
-        "Music & Dance"
-      ],
-      "latitude": 42.2862489,
-      "longitude": -71.0719149
-    },
-    {
-      "id": "430d508d-cacd-81ee-a185-c9d7694ec9cb",
-      "name": "Shabbaton with Rabbi Ari Kahn",
-      "date": "2026-12-11",
-      "time": "",
-      "location": "Beth Abraham Sephardic Synagogue in Boston",
-      "address": "18 Williston Road, Brookline, MA",
-      "price": "",
-      "description": "Join us for a community Shabbaton with Rabbi Ari Kahn of Bar-Ilan University, with talks on Yosef and Chanukah.",
-      "url": "https://www.eventbrite.com/e/shabbaton-with-rabbi-ari-kahn-tickets-2005229564607",
-      "source": "Eventbrite",
-      "categories": [
-        "Middle Eastern"
-      ],
-      "latitude": 42.33915150000001,
-      "longitude": -71.13940149999996
-    },
-    {
-      "id": "430d508d-cacd-81c5-abef-fc68997784a0",
-      "name": "'Twas the Nightingale Before Christmas",
-      "date": "2026-12-11",
-      "time": "",
-      "location": "Saint Ignatius of Loyola Catholic Church",
-      "address": "28 Commonwealth Avenue, Newton, MA",
-      "price": "",
-      "description": "Nightingale Vocal Ensemble reprises her twist on the beloved poem \"Twas the Night Before Christmas.\"",
-      "url": "https://www.eventbrite.com/e/twas-the-nightingale-before-christmas-tickets-2005981917916",
-      "source": "Eventbrite",
-      "categories": [
-        "South Asian"
-      ],
-      "latitude": 42.33953,
-      "longitude": -71.16691159999999
-    },
-    {
-      "id": "430d508d-cacd-815e-8bfa-dd6714e9f96f",
-      "name": "Konpa & Vibes",
-      "date": "2026-12-11",
-      "time": "",
-      "location": "La Perle Restaurant & Lounge",
-      "address": "444 Broadway, Everett, MA",
-      "price": "",
-      "description": "A weekly konpa experience bringing music, culture, and good vibes to your weekend nights.",
-      "url": "https://www.eventbrite.com/e/konpa-vibes-tickets-1980475900732",
-      "source": "Eventbrite",
-      "categories": [
-        "South Asian"
-      ],
-      "latitude": 42.4073946,
-      "longitude": -71.0554736
-    },
-    {
-      "id": "430d508d-cacd-81f8-97bb-c4198b5ab90e",
-      "name": "Boston Musical Meditation and Soul Talks",
-      "date": "2026-12-11",
-      "time": "",
-      "location": "MIT Building 56",
-      "address": "21 Ames Street, Cambridge, MA",
-      "price": "",
-      "description": "Join an in-person circle for mantra meditation, spiritual discussion, and free vegetarian food . Destress yourself with like- minded seekers",
-      "url": "https://www.eventbrite.com/e/boston-musical-meditation-and-soul-talks-tickets-2005035254420",
-      "source": "Eventbrite",
-      "categories": [
-        "South Asian",
-        "Music & Dance",
-        "Talks & Lectures",
-        "Religious"
-      ],
-      "latitude": 42.3607029,
-      "longitude": -71.089851
-    },
-    {
-      "id": "42cd508d-cacd-81ac-91f1-fba073208c13",
-      "name": "Annual Holiday Wreath Making Workshop December 11th, 6:30pm",
-      "date": "2026-12-11",
-      "time": "",
-      "location": "111 Park Street, West Roxbury, MA, USA",
-      "address": "111 Park Street, Boston, MA",
-      "price": "",
-      "description": "Come join us on December 11th at 6:30pm for our Annual Wreath Making Workshop!",
-      "url": "https://www.eventbrite.com/e/annual-holiday-wreath-making-workshop-december-11th-630pm-tickets-2002673374975",
-      "source": "Eventbrite",
-      "categories": [
-        "South Asian",
-        "Arts & Crafts",
-        "Cultural Festival"
-      ],
-      "latitude": 42.2846286,
-      "longitude": -71.1558206
-    },
-    {
-      "id": "42cd508d-cacd-818e-bdc5-d5347a05351f",
-      "name": "Close Friend Happy Hour",
-      "date": "2026-12-11",
-      "time": "",
-      "location": "444 Broadway",
-      "address": "444 Broadway, Everett, MA",
-      "price": "",
-      "description": "CLOSE FRIENDS DAY PARTY",
-      "url": "https://www.eventbrite.com/e/close-friend-happy-hour-tickets-2005682924619",
-      "source": "Eventbrite",
-      "categories": [
-        "South Asian",
-        "Music & Dance"
-      ],
-      "latitude": 42.4074095,
-      "longitude": -71.0555044
-    },
-    {
-      "id": "42cd508d-cacd-8152-934f-ded3fd238de2",
-      "name": "BOSTON\u2019S BIGGEST DESI DHAMAKA: Naughty Or Nice @ Royale Nightclub | Friday",
-      "date": "2026-12-11",
-      "time": "",
-      "location": "Royale",
-      "address": "279 Tremont Street, Boston, MA",
-      "price": "",
-      "description": "Naughty or Nice @ Royale Nightclub Boston | 18+ to Party, 21+ to Drink",
-      "url": "https://www.eventbrite.com/e/bostons-biggest-desi-dhamaka-naughty-or-nice-royale-nightclub-friday-tickets-2005737166859",
-      "source": "Eventbrite",
-      "categories": [
-        "South Asian",
-        "Talks & Lectures"
-      ],
-      "latitude": 42.3499921,
-      "longitude": -71.0655563
-    },
-    {
-      "id": "42cd508d-cacd-816d-8473-e8bae82a549f",
-      "name": "BAD SOCA: Naughty List Edition",
-      "date": "2026-12-11",
-      "time": "",
-      "location": "Sorrel and Lime",
-      "address": "986 blue hill ave, dorchester, MA",
-      "price": "",
-      "description": "BAD SOCA: Naughty List Edition! A Christmas Soca fete featuring DJ Jel, DJ Dredy & Ross Family. FREE with RSVP while supplies last!",
-      "url": "https://www.eventbrite.com/e/bad-soca-naughty-list-edition-tickets-2005427642062",
-      "source": "Eventbrite",
-      "categories": [
-        "South Asian"
-      ],
-      "latitude": 42.2899888,
-      "longitude": -71.0891877
-    },
-    {
-      "id": "422d508d-cacd-8189-b66a-e64d7b33af7f",
-      "name": "Revival Arts Dance Showcase 2026",
-      "date": "2026-12-11",
-      "time": "",
-      "location": "Centro Cristiano de Avivamiento",
-      "address": "330 Edge Hill Rd., Milton, MA",
-      "price": "",
-      "description": "Revival Arts invites you to join us in Milton, Massachusetts for our 2026 dance showcase.",
-      "url": "https://www.eventbrite.com/e/revival-arts-dance-showcase-2026-tickets-2004719831983",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts",
-        "Music & Dance"
-      ],
-      "latitude": 42.2576701,
-      "longitude": -71.0427613
-    },
-    {
-      "id": "422d508d-cacd-8119-86fa-e5d96c7cf8fc",
-      "name": "Musical Chanukah Shabbat with Zach Mayer!",
-      "date": "2026-12-11",
-      "time": "",
-      "location": "The Boston Synagogue",
-      "address": "55 Martha Road, Boston, MA",
-      "price": "",
-      "description": "Celebrate the magic of Chanukah with music, singing, and family fun!",
-      "url": "https://www.eventbrite.com/e/musical-chanukah-shabbat-with-zach-mayer-tickets-2004913366851",
-      "source": "Eventbrite",
-      "categories": [
-        "South Asian",
-        "Music & Dance"
-      ],
-      "latitude": 42.3653694,
-      "longitude": -71.0662151
-    },
-    {
-      "id": "41ad508d-cacd-81b9-95e0-dc84ecedeeef",
-      "name": "Moroccan Cooking Class in Cambridge \u2014 Chicken Tagine with Mixed Veggies",
-      "date": "2026-12-11",
-      "time": "",
-      "location": "The Foundry",
-      "address": "101 Rogers Street, Cambridge, MA",
-      "price": "",
-      "description": "Hands-on Moroccan cooking class in Kendall Square: chicken tagine with mixed veggies, cooked in pairs, mint tea, shared meal. Adults 18+.",
-      "url": "https://www.eventbrite.com/e/moroccan-cooking-class-in-cambridge-chicken-tagine-with-mixed-veggies-tickets-2004679386008",
-      "source": "Eventbrite",
-      "categories": [
-        "Middle Eastern",
-        "Food & Markets"
-      ],
-      "latitude": 42.3666874,
-      "longitude": -71.0827391
-    },
-    {
-      "id": "41ad508d-cacd-8125-8611-ea5edf188c19",
-      "name": "Friday Night Lights: Queer Dance Party with DeVante Love",
-      "date": "2026-12-11",
-      "time": "",
-      "location": "The Dance Complex",
-      "address": "536 Massachusetts Avenue, Cambridge, MA",
-      "price": "",
-      "description": "A campy queer dance party featuring vogue, waacking, club & house moves. Turn your body into an instrument of joy, love & ferocity.",
-      "url": "https://www.eventbrite.com/e/friday-night-lights-queer-dance-party-with-devante-love-tickets-2004527446553",
-      "source": "Eventbrite",
-      "categories": [
-        "Arts & Crafts",
-        "Music & Dance"
-      ],
-      "latitude": 42.364204,
-      "longitude": -71.1023075
-    },
-    {
-      "id": "41ad508d-cacd-818d-a6e2-fd79be2ba685",
-      "name": "\ufe0f Bollywood Glitz: Black & Gold Edition (Hartford, CT)",
-      "date": "2026-12-11",
-      "time": "",
-      "location": "191 Ann Uccello St",
-      "address": "191 Ann Uccello Street, Hartford, CT",
-      "price": "",
-      "description": "Get ready to shine in black and gold vibes with nonstop Bollywood beats and good times all night long!",
-      "url": "https://www.eventbrite.com/e/bollywood-glitz-black-gold-edition-hartford-ct-tickets-2004676483326",
-      "source": "Eventbrite",
-      "categories": [
-        "South Asian",
-        "Arts & Crafts",
-        "Music & Dance"
-      ],
-      "latitude": 41.7681187,
-      "longitude": -72.6781728
+      "latitude": null,
+      "longitude": null
     },
     {
       "id": "430d508d-cacd-813d-854f-cb2943b8faef",
@@ -7786,5 +6384,5 @@
       "longitude": -71.05251179999999
     }
   ],
-  "updated": "2026-12-08T11:52:48.900793"
+  "updated": "2026-12-12T15:35:50.637324"
 }
